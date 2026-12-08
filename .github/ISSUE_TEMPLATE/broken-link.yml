@@ -1,0 +1,21 @@
+name: Broken or wrong careers link
+description: A careers link is dead, redirects somewhere wrong, or is not the official page
+title: "Broken link: "
+labels: ["broken-link"]
+body:
+  - type: input
+    id: company
+    attributes:
+      label: Company name
+    validations:
+      required: true
+  - type: input
+    id: correct-url
+    attributes:
+      label: Correct careers page URL (if you know it)
+      description: Official company page only, not LinkedIn or job boards
+  - type: textarea
+    id: details
+    attributes:
+      label: What is wrong?
+      placeholder: Shows a 404 page, redirects to the home page, etc.

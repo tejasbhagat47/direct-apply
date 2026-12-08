@@ -1,0 +1,22 @@
+name: Suggest a company
+description: Ask us to add a company
+title: "Add company: "
+labels: ["new-company"]
+body:
+  - type: input
+    id: company
+    attributes:
+      label: Company name
+    validations:
+      required: true
+  - type: input
+    id: url
+    attributes:
+      label: Careers page URL
+      description: The company's own careers page, not LinkedIn or job boards
+    validations:
+      required: true
+  - type: textarea
+    id: details
+    attributes:
+      label: Anything else? (region, what the company does)
