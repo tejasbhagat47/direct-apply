@@ -49,7 +49,7 @@ Entry schema (matching `lib/types.ts`):
 `scripts/check-links.mjs` runs every Monday through GitHub Actions
 (`.github/workflows/check-links.yml`). It marks working links as verified and hides links that
 return 404 or 410. Temporary errors (403, 429, timeouts) leave the entry unchanged, since many
-careers sites block bots.
+careers sites block bots. The check runs every Monday and the site shows the last check date.
 
 ## Deploy
 

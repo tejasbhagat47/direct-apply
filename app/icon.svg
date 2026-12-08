@@ -1,15 +1,8 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="12 1 66 66" fill="none">
-  <defs>
-    <linearGradient id="d-grad" x1="20%" y1="0%" x2="80%" y2="100%">
-      <stop offset="0%" stop-color="#8B5CF6" />
-      <stop offset="100%" stop-color="#4B3BB0" />
-    </linearGradient>
-    <mask id="d-mask">
-      <rect x="0" y="0" width="90" height="68" fill="white" />
-      <path d="M13.5 18.5 C23.5 25.5 32.5 28.2 40 28.8 L41 21.5 L59.5 34 L41 46.5 L40 39.2 C32.5 39.8 23.5 42.5 13.5 49.5 L22 34 Z" fill="black" stroke="black" stroke-width="4.2" stroke-linejoin="round" />
-    </mask>
-  </defs>
-  <path fill-rule="evenodd" fill="url(#d-grad)" mask="url(#d-mask)" d="M33.5 9 H55.5 C68.5 9 76.5 18 76.5 34 C76.5 50 67.5 59 53 59 H33.5 C30.8 59 29 57.2 29 54.5 V13.5 C29 10.8 30.8 9 33.5 9 Z M35 14.5 V53.2 H52.5 C63.5 53.2 70 46.8 70 34 C70 23 64.5 17 55 17 V14.5 Z" />
-  <path d="M13.5 18.5 C23.5 25.5 32.5 28.2 40 28.8 L41 21.5 L59.5 34 L41 46.5 L40 39.2 C32.5 39.8 23.5 42.5 13.5 49.5 L22 34 Z" fill="#4B3BB0" />
-  <path d="M13.5 18.5 C23.5 25.5 32.5 28.2 40 28.8 L41 21.5 L59.5 34 L22 34 Z" fill="#8B5CF6" />
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="-19 -39 138 138" fill="none">
+  <rect x="-19" y="-39" width="138" height="138" rx="30" fill="#12203A" />
+  <g stroke="#FFFFFF" stroke-width="5.5" stroke-linecap="butt" stroke-linejoin="miter">
+    <path d="M2.7 13.5 V58 H30 A17.6 28 0 0 0 30 2 H2.7 V4.8" />
+    <path d="M48.8 58.9 L72.4 3.0 L99.3 58.9" />
+    <path d="M66.5 39.5 H90.2" />
+  </g>
 </svg>

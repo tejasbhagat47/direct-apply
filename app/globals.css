@@ -9,8 +9,6 @@
   --ok: #1b7f55;
   --on-ink: #ffffff;
   --on-accent: #ffffff;
-  --logo-light: #8b5cf6;
-  --logo-dark: #4b3bb0;
   --display: "Bricolage Grotesque", "Segoe UI", system-ui, sans-serif;
   --body: "Public Sans", "Segoe UI", system-ui, sans-serif;
 }
@@ -26,8 +24,6 @@
   --ok: #4cc38a;
   --on-ink: #0e1524;
   --on-accent: #0e1524;
-  --logo-light: #a78bfa;
-  --logo-dark: #7c6ae6;
 }
 
 * {
@@ -100,7 +96,7 @@ a {
 .brand-logo {
   display: block;
   width: auto;
-  aspect-ratio: 90 / 68;
+  aspect-ratio: 104 / 63;
   flex-shrink: 0;
 }
 
@@ -205,6 +201,21 @@ a {
   margin: 1.75rem 0 0.5rem;
   color: var(--muted);
   font-size: 0.9375rem;
+}
+
+.verify-note {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.45rem;
+  margin: 0 0 1rem;
+  color: var(--muted);
+  font-size: 0.875rem;
+  line-height: 1.4;
+}
+
+.verify-note svg {
+  flex-shrink: 0;
+  margin-top: 0.18em;
 }
 
 /* Results */
@@ -417,6 +428,14 @@ a {
 
 .footer p {
   margin: 0;
+}
+
+.footer p + p {
+  margin-top: 0.5rem;
+}
+
+.footer-note {
+  font-size: 0.875rem;
 }
 
 /* Mobile */

@@ -15,9 +15,11 @@ function verifiedText(date: string | null) {
 export default function Directory({
   companies,
   repoUrl,
+  lastChecked,
 }: {
   companies: Company[];
   repoUrl: string;
+  lastChecked: string | null;
 }) {
   const [query, setQuery] = useState("");
   const [group, setGroup] = useState<CompanyGroup | "">("");
@@ -134,6 +136,29 @@ export default function Directory({
         {totalPages > 1
           ? ` · Showing ${startIndex + 1}–${Math.min(startIndex + PAGE_SIZE, results.length)}`
           : ""}
+      </p>
+
+      <p className="verify-note">
+        <svg
+          aria-hidden="true"
+          focusable="false"
+          width="14"
+          height="14"
+          viewBox="0 0 24 24"
+          fill="none"
+          stroke="currentColor"
+          strokeWidth="2"
+          strokeLinecap="round"
+          strokeLinejoin="round"
+        >
+          <circle cx="12" cy="12" r="10" />
+          <polyline points="12 6 12 12 16 14" />
+        </svg>
+        <span>
+          {lastChecked
+            ? `Links are re-verified automatically every Monday. Last check: ${lastChecked}.`
+            : "Links are re-verified automatically every Monday."}
+        </span>
       </p>
 
       {results.length === 0 ? (
