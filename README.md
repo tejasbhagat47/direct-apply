@@ -57,6 +57,11 @@ Push the GitHub repo and import it on Vercel (no build configuration needed; Nex
 
 In your GitHub repository, set **Settings -> Actions -> General -> Workflow permissions** to **Read and write permissions** so the weekly link checker workflow can commit its updated results to `data/companies.json`.
 
+## Analytics
+
+The site uses Vercel Web Analytics (page views only, no cookies). After deploying, enable it in
+the Vercel dashboard under the project's **Analytics** tab.
+
 ## Ideas for later
 
 - Role-area and "hires freshers" filters

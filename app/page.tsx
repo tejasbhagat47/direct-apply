@@ -46,6 +46,9 @@ export default function Home() {
         <p className="footer-note">
           Links that block our automatic checker keep their previous verified date.
         </p>
+        <p className="footer-note">
+          We count page views with privacy-friendly analytics that use no cookies.
+        </p>
       </footer>
     </div>
   );
