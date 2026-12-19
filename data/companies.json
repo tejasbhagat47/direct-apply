@@ -779,5 +779,115 @@
     "group": "startup",
     "lastVerified": "2026-12-14",
     "status": "ok"
+  },
+  {
+    "id": "meta",
+    "name": "Meta",
+    "careersUrl": "https://www.metacareers.com/",
+    "category": "Big Tech / Global Product MNC (Public)",
+    "businessType": "Social Media, Digital Ads, VR/AR & AI",
+    "region": "Global",
+    "group": "mnc",
+    "lastVerified": "2026-12-19",
+    "status": "ok"
+  },
+  {
+    "id": "apple",
+    "name": "Apple",
+    "careersUrl": "https://jobs.apple.com/",
+    "category": "Big Tech / Global Hardware & Software MNC (Public)",
+    "businessType": "Consumer Electronics, OS & Digital Services",
+    "region": "Global",
+    "group": "mnc",
+    "lastVerified": "2026-12-19",
+    "status": "redirected"
+  },
+  {
+    "id": "netflix",
+    "name": "Netflix",
+    "careersUrl": "https://jobs.netflix.com/",
+    "category": "Big Tech / Global Streaming MNC (Public)",
+    "businessType": "Video Streaming, Entertainment & Gaming",
+    "region": "Global",
+    "group": "mnc",
+    "lastVerified": "2026-12-19",
+    "status": "ok"
+  },
+  {
+    "id": "uber",
+    "name": "Uber",
+    "careersUrl": "https://www.uber.com/careers",
+    "category": "Global Tech Giant (Public Enterprise)",
+    "businessType": "Ride-Hailing, Delivery & Mobility Platform",
+    "region": "Global",
+    "group": "mnc",
+    "lastVerified": "2026-12-19",
+    "status": "redirected"
+  },
+  {
+    "id": "airbnb",
+    "name": "Airbnb",
+    "careersUrl": "https://careers.airbnb.com/",
+    "category": "Global Tech Giant (Public Enterprise)",
+    "businessType": "Online Travel & Hospitality Marketplace",
+    "region": "Global",
+    "group": "mnc",
+    "lastVerified": "2026-12-19",
+    "status": "ok"
+  },
+  {
+    "id": "linkedin",
+    "name": "LinkedIn",
+    "careersUrl": "https://careers.linkedin.com/",
+    "category": "Global Product MNC (Public / Microsoft Subsidiary)",
+    "businessType": "Professional Networking & B2B SaaS",
+    "region": "Global",
+    "group": "mnc",
+    "lastVerified": "2026-12-19",
+    "status": "ok"
+  },
+  {
+    "id": "github",
+    "name": "GitHub",
+    "careersUrl": "https://github.careers/",
+    "category": "Global Product MNC (Public / Microsoft Subsidiary)",
+    "businessType": "Developer Collaboration, DevOps & AI Coding",
+    "region": "Global",
+    "group": "mnc",
+    "lastVerified": "2026-12-19",
+    "status": "redirected"
+  },
+  {
+    "id": "spotify",
+    "name": "Spotify",
+    "careersUrl": "https://www.lifeatspotify.com/",
+    "category": "Global Product MNC (Public Enterprise)",
+    "businessType": "Audio Streaming & Podcast Platform",
+    "region": "Global",
+    "group": "mnc",
+    "lastVerified": "2026-12-19",
+    "status": "ok"
+  },
+  {
+    "id": "shopify",
+    "name": "Shopify",
+    "careersUrl": "https://www.shopify.com/careers",
+    "category": "Global Product MNC (Public Enterprise)",
+    "businessType": "E-Commerce Platform & Merchant Infrastructure",
+    "region": "Global",
+    "group": "mnc",
+    "lastVerified": "2026-12-19",
+    "status": "ok"
+  },
+  {
+    "id": "snowflake",
+    "name": "Snowflake",
+    "careersUrl": "https://careers.snowflake.com/us/en",
+    "category": "Global Product MNC (Public Enterprise)",
+    "businessType": "Cloud Data Warehouse & AI Data Cloud",
+    "region": "Global",
+    "group": "mnc",
+    "lastVerified": "2026-12-19",
+    "status": "ok"
   }
 ]
