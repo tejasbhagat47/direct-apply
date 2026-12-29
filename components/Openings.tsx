@@ -1,6 +1,6 @@
 "use client";
 
-import { useEffect, useMemo, useState } from "react";
+import { useEffect, useMemo, useRef, useState } from "react";
 import type { OpeningSnapshot } from "../lib/openings";
 import { TYPE_LABELS } from "../lib/types";
 import { activeJobs, isEarly } from "../lib/opening-merge.mjs";
@@ -19,6 +19,8 @@ export default function Openings({ snapshot, discovered }: { snapshot: OpeningSn
   const [group, setGroup] = useState("");
   const [freshness, setFreshness] = useState("");
   const [page, setPage] = useState(1);
+  const openingsRef = useRef<HTMLElement>(null);
+  const paginationRequested = useRef(false);
   // Same initial value for server rendering and hydration; check staleness
   // against the visitor's clock afterwards even if the last deployment failed.
   const refreshed = [snapshot.generatedAt, discovered.generatedAt].filter(Boolean).sort().at(-1);
@@ -43,7 +45,21 @@ export default function Openings({ snapshot, discovered }: { snapshot: OpeningSn
   const currentPage = Math.min(page, totalPages);
   const pageItems = filtered.slice((currentPage - 1) * PAGE_SIZE, currentPage * PAGE_SIZE);
 
-  return <section aria-label="Current openings">
+  // Only pagination should move the viewport; typing or changing filters should not.
+  useEffect(() => {
+    if (!paginationRequested.current) return;
+    paginationRequested.current = false;
+    openingsRef.current?.focus({ preventScroll: true });
+    window.scrollTo({ top: 0, left: 0, behavior: "instant" });
+  }, [currentPage]);
+
+  function changePage(next: number) {
+    if (next < 1 || next > totalPages || next === currentPage) return;
+    paginationRequested.current = true;
+    setPage(next);
+  }
+
+  return <section ref={openingsRef} tabIndex={-1} aria-label="Current openings">
     <div className="openings-status">
       <span>{refreshed ? "Last refresh: " + formatDate(refreshed) : "First sync pending"}</span>
       <span>{activeSources.size} of {snapshot.sources.length} employer feeds current</span>
@@ -90,8 +106,8 @@ export default function Openings({ snapshot, discovered }: { snapshot: OpeningSn
     {totalPages > 1 && <div className="pagination">
       <p className="pagination-info">Page {currentPage} of {totalPages}</p>
       <div className="pagination-controls">
-        <button className="page-button" disabled={currentPage === 1} onClick={() => setPage(currentPage - 1)}>Previous</button>
-        <button className="page-button" disabled={currentPage === totalPages} onClick={() => setPage(currentPage + 1)}>Next</button>
+        <button className="page-button" disabled={currentPage === 1} onClick={() => changePage(currentPage - 1)}>Previous</button>
+        <button className="page-button" disabled={currentPage === totalPages} onClick={() => changePage(currentPage + 1)}>Next</button>
       </div>
     </div>}
   </section>;
