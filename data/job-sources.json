@@ -107,5 +107,64 @@
     "provider": "smartrecruiters",
     "board": "QADInc",
     "hosts": []
+  },
+  {
+    "id": "mongodb",
+    "name": "MongoDB",
+    "group": "mnc",
+    "provider": "greenhouse",
+    "board": "mongodb",
+    "hosts": [
+      "www.mongodb.com",
+      "mongodb.com"
+    ]
+  },
+  {
+    "id": "arista",
+    "name": "Arista Networks",
+    "group": "mnc",
+    "provider": "smartrecruiters",
+    "board": "AristaNetworks",
+    "hosts": []
+  },
+  {
+    "id": "nielseniq",
+    "name": "NielsenIQ",
+    "group": "mnc",
+    "provider": "smartrecruiters",
+    "board": "NielsenIQ",
+    "hosts": []
+  },
+  {
+    "id": "experian",
+    "name": "Experian",
+    "group": "mnc",
+    "provider": "smartrecruiters",
+    "board": "Experian",
+    "hosts": []
+  },
+  {
+    "id": "sutherland",
+    "name": "Sutherland",
+    "group": "mnc",
+    "provider": "smartrecruiters",
+    "board": "Sutherland",
+    "hosts": []
+  },
+  {
+    "id": "western-digital",
+    "name": "Western Digital",
+    "group": "mnc",
+    "provider": "smartrecruiters",
+    "board": "WesternDigital",
+    "hosts": []
+  },
+  {
+    "id": "eurofins",
+    "name": "Eurofins",
+    "group": "mnc",
+    "provider": "smartrecruiters",
+    "board": "Eurofins",
+    "hosts": []
   }
 ]

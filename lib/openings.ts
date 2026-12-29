@@ -10,6 +10,7 @@ export interface Opening {
   title: string;
   location: string;
   level: OpeningLevel;
+  levelEvidence?: string;
   employment: string;
   url: string;
   publishedAt: string;

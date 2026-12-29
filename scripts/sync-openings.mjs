@@ -12,14 +12,39 @@ const INDIA = /\b(india|bengaluru|bangalore|hyderabad|pune|mumbai|gurugram|gurga
 const TECH = /\b(software|developer|development engineer|engineer|engineering|cloud|devops|sre|platform|infrastructure|network|security|cyber|automation|qa|quality assurance|testing|technical|technology|data|machine learning|artificial intelligence|ai|ml|backend|frontend|front.end|full.stack|systems|it|database|sdet|programmer|programming|site reliability)\b/i;
 const SENIOR = /\b(senior|sr\.?|staff|principal|lead|manager|director|head|chief|architect|iii|iv|ii)\b/i;
 
+// Associate can mean 3–5 years. Use qualifications and employer metadata
+// when available; titles are signals, not eligibility guarantees.
+function plain(text) {
+  return String(text || "").replace(/&amp;/g, "&").replace(/&lt;/g, "<").replace(/&gt;/g, ">")
+    .replace(/<[^>]*>/g," ").replace(/&(?:nbsp|#160);/g," ").replace(/&(?:ndash|mdash);/g,"–")
+    .replace(/\s+/g," ").trim();
+}
+export function classify(title, commitment = "", experience = "", qualifications = "") {
+  const normalized = title.replace(/_/g," ").toLowerCase();
+  const metadata = String(experience).toLowerCase();
+  const text = plain(qualifications);
+  // Prefer explicit numeric experience requirements to guessing from a title.
+  const ranges = [...text.matchAll(/\b(\d{1,2})\s*(?:(?:[-–—]|to)\s*(\d{1,2})\s*)?\+?\s*years?(?:['’])?\s*(?:of\s+)?(?:[\w-]+\s+){0,4}experience\b/gi)];
+  const minimums = ranges.map(r => Number(r[1]));
+  if (SENIOR.test(normalized) || /mid.senior|executive|director|experienced hire|professional hire/i.test(metadata) && !minimums.some(n=>n<=1) ||
+      minimums.some(n=>n>=2)) return {level:"Other", levelEvidence: minimums.some(n=>n>=2) ? "Posting mentions " + Math.max(...minimums) + "+ years experience; check requirements" : "Experienced or other career level"};
+  if (/\bapprentice(ship)?\b/.test(normalized) || /apprentice(ship)?/i.test(commitment)) return {level:"Apprenticeship",levelEvidence:"Apprenticeship title or type"};
+  if (/\b(intern|internship|co-op)\b/.test(normalized) || /internship|^intern$/i.test(commitment) || metadata === "internship") return {level:"Internship",levelEvidence:"Internship title or type"};
+  if (minimums.length && minimums.every(n=>n<=1)) {
+    const best = ranges.find(r=>Number(r[1])===Math.max(...minimums));
+    const signal = best[2] ? best[1]+"–"+best[2] : best[1] + (best[0].includes("+")?"+":"");
+    return {level:"Graduate / Entry-level",levelEvidence:"Posting mentions " + signal + " years experience; check requirements"};
+  }
+  if (/\b(?:fresh(?:er|ers| graduate[s]?)|recent graduates?|new graduates?|no (?:prior|professional|work) experience)\b/i.test(text)) return {level:"Graduate / Entry-level",levelEvidence:"Posting mentions fresh/recent graduates"};
+  if (/entry.level|graduate hire|university hire|early career/i.test(metadata)) return {level:"Graduate / Entry-level",levelEvidence:"Employer early-career category"};
+  if (/\b(graduate|freshers?|trainee|junior|jr\.?|entry.level|new.grad|early.career)\b/.test(normalized) || /\b(?:engineer|developer|analyst|sde|sdet)[\s-]+(?:i|1)\b/i.test(normalized)) {
+    return {level:"Graduate / Entry-level",levelEvidence:"Entry-level title signal; check requirements"};
+  }
+  if (/\bassociate\b/.test(normalized) || metadata === "associate") return {level:"Associate",levelEvidence:"Associate title; experience unclear"};
+  return {level:"Other",levelEvidence:"Experience not established"};
+}
 export function level(title, commitment = "") {
-  const t = title.toLowerCase();
-  if (SENIOR.test(t)) return "Other";
-  if (/\bapprentice(ship)?\b/.test(t)) return "Apprenticeship";
-  if (/\b(intern|internship|co-op)\b/.test(t) || /internship/i.test(commitment)) return "Internship";
-  if (/\b(graduate|fresher|trainee|junior|entry.level|new.grad|early.career)\b/.test(t) || /\b(?:engineer|developer|analyst)\s+(?:i|1)\b/i.test(t)) return "Graduate / Entry-level";
-  if (/\bassociate\b/.test(t)) return "Associate";
-  return "Other";
+  return classify(title,commitment).level;
 }
 
 function date(value) {
@@ -72,10 +97,14 @@ export function normalize(src, raw, now, prior = new Map()) {
   const commitment = greenhouse
     ? (raw.metadata || []).find(x => x.name === "Employment Type" && typeof x.value === "string")?.value || ""
     : smart ? raw.typeOfEmployment?.label || "" : raw.categories?.commitment || "";
+  const experience = greenhouse
+    ? (raw.metadata || []).filter(x => /^(type|career level|experience level|seniority)$/i.test(x.name) && typeof x.value === "string").map(x=>x.value).join(" ")
+    : smart ? raw.experienceLevel?.id || "" : "";
+  const classification = classify(title, commitment, experience, raw.qualifications || "");
   return {
     id, requisitionId: greenhouse && raw.internal_job_id != null ? String(raw.internal_job_id) : smart && raw.jobId ? String(raw.jobId) : null, sourceId: src.id, company: src.name, group: src.group, title: title.trim(),
     location: [...new Set(locations.filter(l => typeof l === "string" && l.trim()))].join(" / "),
-    level: level(title, commitment),
+    ...classification,
     employment: typeof commitment === "string" ? commitment : "",
     url, publishedAt: published, firstSeen: prior.get(id)?.firstSeen || now,
     lastSeen: now
@@ -95,10 +124,25 @@ async function fetchJson(url, fetchImpl) {
 export async function fetchBoard(src, fetchImpl = fetch, now = new Date().toISOString()) {
   if (!/^[\w-]+$/.test(src.board)) throw new Error("Invalid board name");
   if (src.provider === "greenhouse") {
-    const payload = await fetchJson("https://boards-api.greenhouse.io/v1/boards/" + encodeURIComponent(src.board) + "/jobs", fetchImpl);
+    const base = "https://boards-api.greenhouse.io/v1/boards/" + encodeURIComponent(src.board) + "/jobs";
+    const payload = await fetchJson(base, fetchImpl);
     if (!Array.isArray(payload.jobs) || (Number.isInteger(payload.meta?.total) && payload.meta.total !== payload.jobs.length)) throw new Error("Incomplete board response");
     if (payload.jobs.some(j => !j || typeof j.title !== "string" || j.id == null)) throw new Error("Invalid board entries");
-    return payload.jobs;
+    // Avoid requesting complete descriptions for old, irrelevant or clearly
+    // senior roles. For possible entry-level roles, inspect public job details.
+    const matches = payload.jobs.map(j=>({j, normalized:normalize(src,j,now)})).filter(({normalized})=>normalized);
+    const results = [];
+    for (let i=0;i<matches.length;i+=3) {
+      const batch = await Promise.allSettled(matches.slice(i,i+3).map(async ({j,normalized})=>{
+        if (SENIOR.test(j.title.replace(/_/g," "))) return j;
+        const detail = await fetchJson(base + "/" + encodeURIComponent(j.id),fetchImpl);
+        if (String(detail.id)!==String(j.id)) throw new Error("Job ID mismatch");
+        // Only pass transient description text through classification; never persist it.
+        return {...j, qualifications: detail.content || "", metadata:detail.metadata || j.metadata};
+      }));
+      for (const item of batch) if (item.status === "fulfilled") results.push(item.value);
+    }
+    return results;
   }
   if (src.provider === "smartrecruiters") {
     const base = "https://api.smartrecruiters.com/v1/companies/" + encodeURIComponent(src.board) + "/postings";
@@ -120,7 +164,7 @@ export async function fetchBoard(src, fetchImpl = fetch, now = new Date().toISOS
         if (!/^[\w-]+$/.test(String(j.id))) return null;
         const details = await fetchJson(base + "/" + encodeURIComponent(j.id), fetchImpl);
         if (String(details.id) !== String(j.id)) throw new Error("Job ID mismatch");
-        return {...j, jobId: details.jobId, postingUrl: details.postingUrl, applyUrl: details.applyUrl};
+        return {...j, jobId: details.jobId, postingUrl: details.postingUrl, applyUrl: details.applyUrl, experienceLevel:details.experienceLevel || j.experienceLevel, qualifications:details.jobAd?.sections?.qualifications?.text || ""};
       }));
       for (const item of batch) {
         if (item.status === "rejected") console.warn(src.name + ": skipped inaccessible posting");
