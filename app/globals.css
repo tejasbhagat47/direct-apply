@@ -528,3 +528,32 @@ a {
     animation: none !important;
   }
 }
+
+/* Latest openings */
+.site-nav { display:flex; align-items:center; gap:0.4rem; margin-left:auto; }
+.site-nav a { display:block; border-radius:6px; padding:0.55rem 0.75rem; font-weight:600; font-size:0.9rem; text-decoration:none; color:var(--muted); white-space:nowrap; }
+.site-nav a[aria-current="page"] { color:var(--ink); background:var(--surface); border:1px solid var(--line); }
+.site-nav a:hover { color:var(--accent); }
+.eyebrow { margin:0 0 0.8rem; font-weight:700; letter-spacing:0.08em; font-size:0.78rem; color:var(--accent); }
+.openings-banner { display:flex; gap:1rem; align-items:center; justify-content:space-between; border:1px solid var(--line); border-radius:8px; background:var(--surface); padding:1rem 1.25rem; margin-bottom:2rem; }
+.openings-banner p { margin:0.2rem 0 0; color:var(--muted); font-size:0.9rem; }
+.openings-status { display:flex; gap:0.5rem 1.25rem; flex-wrap:wrap; color:var(--muted); font-size:0.9rem; margin:0 0 1rem; }
+.openings-status span { border:1px solid var(--line); background:var(--surface); padding:0.4rem 0.65rem; border-radius:6px; }
+.opening-list { border-top:2px solid var(--ink); }
+.opening-card { display:flex; align-items:center; gap:1.5rem; justify-content:space-between; padding:1.15rem 0.75rem; border-bottom:1px solid var(--line); }
+.opening-card:hover { background:var(--surface); }
+.opening-company { margin:0 0 0.35rem; font-weight:600; color:var(--accent); font-size:0.9rem; }
+.opening-company span { color:var(--muted); border:1px solid var(--line); border-radius:4px; padding:0.1rem 0.35rem; margin-left:0.45rem; font-weight:500; font-size:0.75rem; }
+.opening-card h2 { font-family:var(--display); font-size:1.35rem; line-height:1.25; margin:0; }
+.opening-details { margin:0.3rem 0 0; color:var(--muted); font-size:0.9rem; }
+.opening-tags { display:flex; flex-wrap:wrap; gap:0.4rem; margin-top:0.6rem; }
+.opening-tags span { padding:0.15rem 0.5rem; color:var(--muted); border:1px solid var(--line); border-radius:4px; font-size:0.8rem; }
+.opening-apply { flex-shrink:0; }
+.opening-sources { border-top:1px solid var(--line); margin-top:2rem; padding-top:1rem; color:var(--muted); }
+.opening-sources h2 { color:var(--ink); font-size:1.15rem; margin:0; }
+@media (max-width:640px) {
+  .site-header { flex-wrap:wrap; }
+  .site-nav { order:3; flex-basis:100%; margin-left:0; }
+  .opening-card, .openings-banner { align-items:stretch; flex-direction:column; gap:0.75rem; }
+  .opening-card .apply, .openings-banner .apply { width:100%; text-align:center; }
+}

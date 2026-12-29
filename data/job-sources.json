@@ -1,0 +1,111 @@
+[
+  {
+    "id": "cloudflare",
+    "name": "Cloudflare",
+    "group": "mnc",
+    "provider": "greenhouse",
+    "board": "cloudflare",
+    "hosts": [
+      "cloudflare.com",
+      "www.cloudflare.com"
+    ]
+  },
+  {
+    "id": "stripe",
+    "name": "Stripe",
+    "group": "mnc",
+    "provider": "greenhouse",
+    "board": "stripe",
+    "hosts": [
+      "stripe.com"
+    ]
+  },
+  {
+    "id": "datadog",
+    "name": "Datadog",
+    "group": "mnc",
+    "provider": "greenhouse",
+    "board": "datadog",
+    "hosts": [
+      "careers.datadoghq.com"
+    ]
+  },
+  {
+    "id": "databricks",
+    "name": "Databricks",
+    "group": "mnc",
+    "provider": "greenhouse",
+    "board": "databricks",
+    "hosts": [
+      "www.databricks.com",
+      "databricks.com"
+    ]
+  },
+  {
+    "id": "celonis",
+    "name": "Celonis",
+    "group": "mnc",
+    "provider": "greenhouse",
+    "board": "celonis",
+    "hosts": [
+      "www.celonis.com",
+      "celonis.com"
+    ]
+  },
+  {
+    "id": "rubrik",
+    "name": "Rubrik",
+    "group": "mnc",
+    "provider": "greenhouse",
+    "board": "rubrik",
+    "hosts": [
+      "www.rubrik.com",
+      "rubrik.com"
+    ]
+  },
+  {
+    "id": "canonical",
+    "name": "Canonical",
+    "group": "mnc",
+    "provider": "greenhouse",
+    "board": "canonical",
+    "hosts": [
+      "canonical.com"
+    ],
+    "includeWorldwideRemote": true
+  },
+  {
+    "id": "razorpay",
+    "name": "Razorpay",
+    "group": "startup",
+    "provider": "greenhouse",
+    "board": "razorpaysoftwareprivatelimited",
+    "hosts": [
+      "razorpay.com"
+    ]
+  },
+  {
+    "id": "bosch",
+    "name": "Bosch",
+    "group": "mnc",
+    "provider": "smartrecruiters",
+    "board": "BoschGroup",
+    "hosts": []
+  },
+  {
+    "id": "freshworks",
+    "name": "Freshworks",
+    "group": "mnc",
+    "provider": "smartrecruiters",
+    "board": "Freshworks",
+    "hosts": []
+  },
+  {
+    "id": "qad",
+    "name": "QAD",
+    "group": "mnc",
+    "provider": "smartrecruiters",
+    "board": "QADInc",
+    "hosts": []
+  }
+]

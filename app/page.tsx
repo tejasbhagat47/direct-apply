@@ -1,3 +1,4 @@
+import Link from "next/link";
 import companies from "../data/companies.json";
 import Directory from "../components/Directory";
 import SiteHeader from "../components/SiteHeader";
@@ -30,10 +31,14 @@ export default function Home() {
         <section className="hero">
           <h1>Apply where your application actually lands.</h1>
           <p className="lede">
-            Direct careers-page links for MNCs, mid-size companies and startups. No job board, no
-            reposted listings, nothing else.
+            Direct careers-page links for MNCs, mid-size companies and startups. No job-board middlemen.
           </p>
         </section>
+
+        <aside className="openings-banner">
+          <div><strong>Looking for a specific role?</strong><p>Browse technical openings from selected official employer feeds, refreshed daily.</p></div>
+          <Link href="/openings" className="apply">Latest Openings ↗</Link>
+        </aside>
 
         <Directory companies={data} repoUrl={REPO_URL} lastChecked={lastChecked} />
       </main>
