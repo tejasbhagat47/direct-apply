@@ -5,11 +5,11 @@ import "./globals.css";
 
 const socialTitle = "DirectApply: apply on the careers page, not the job board";
 const socialDescription =
-  "Direct careers-page links for 60+ MNCs, mid-size companies and startups. No job boards, no reposted listings. Links re-verified every Monday.";
+  "Direct careers-page links for 60+ MNCs, mid-size companies and startups. Official careers links and selected live job feeds.";
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
-  title: "DirectApply: careers page links, nothing else",
+  title: "DirectApply: direct career links and latest openings",
   description:
     "Direct careers-page links for MNCs, mid-size companies and startups. Apply on the company's own page, no job-board middlemen.",
   openGraph: {
