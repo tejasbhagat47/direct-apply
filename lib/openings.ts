@@ -14,6 +14,8 @@ export interface Opening {
   employment: string;
   url: string;
   publishedAt: string;
+  datePrecision?: "date" | "relative";
+  expiresAt?: string;
   firstSeen: string;
   lastSeen: string;
 }
