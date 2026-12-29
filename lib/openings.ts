@@ -3,6 +3,7 @@ import type { CompanyGroup } from "./types";
 export type OpeningLevel = "Apprenticeship" | "Internship" | "Graduate / Entry-level" | "Associate" | "Other";
 export interface Opening {
   id: string;
+  requisitionId: string | null;
   sourceId: string;
   company: string;
   group: CompanyGroup;
@@ -11,7 +12,7 @@ export interface Opening {
   level: OpeningLevel;
   employment: string;
   url: string;
-  publishedAt: string | null;
+  publishedAt: string;
   firstSeen: string;
   lastSeen: string;
 }

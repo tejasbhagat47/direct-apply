@@ -85,27 +85,27 @@
     ]
   },
   {
-    "id": "meesho",
-    "name": "Meesho",
-    "group": "startup",
-    "provider": "lever",
-    "board": "meesho",
+    "id": "bosch",
+    "name": "Bosch",
+    "group": "mnc",
+    "provider": "smartrecruiters",
+    "board": "BoschGroup",
     "hosts": []
   },
   {
-    "id": "wayground",
-    "name": "Wayground",
-    "group": "startup",
-    "provider": "lever",
-    "board": "Wayground",
+    "id": "freshworks",
+    "name": "Freshworks",
+    "group": "mnc",
+    "provider": "smartrecruiters",
+    "board": "Freshworks",
     "hosts": []
   },
   {
-    "id": "drivetrain",
-    "name": "Drivetrain",
-    "group": "startup",
-    "provider": "lever",
-    "board": "drivetrain",
+    "id": "qad",
+    "name": "QAD",
+    "group": "mnc",
+    "provider": "smartrecruiters",
+    "board": "QADInc",
     "hosts": []
   }
 ]

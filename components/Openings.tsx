@@ -13,7 +13,7 @@ const formatDate = (date: string) => new Intl.DateTimeFormat("en-GB", {
 
 export default function Openings({ snapshot }: { snapshot: OpeningSnapshot }) {
   const [query, setQuery] = useState("");
-  const [level, setLevel] = useState("early");
+  const [level, setLevel] = useState("");
   const [group, setGroup] = useState("");
   const [freshness, setFreshness] = useState("");
   const [page, setPage] = useState(1);
@@ -25,12 +25,11 @@ export default function Openings({ snapshot }: { snapshot: OpeningSnapshot }) {
     s => s.status === "ok" && now - Date.parse(s.lastChecked) <= 3 * DAY
   ).map(s => s.id)), [snapshot.sources, now]);
 
-  const current = useMemo(() => snapshot.jobs.filter(j => activeSources.has(j.sourceId)), [snapshot.jobs, activeSources]);
+  const current = useMemo(() => snapshot.jobs.filter(j => activeSources.has(j.sourceId) && j.publishedAt && Date.parse(j.publishedAt) <= now && now - Date.parse(j.publishedAt) <= 10 * DAY), [snapshot.jobs, activeSources]);
   const filtered = current.filter(j => {
     if (level === "early" && !["Apprenticeship", "Internship", "Graduate / Entry-level", "Associate"].includes(j.level)) return false;
     if (level && level !== "early" && j.level !== level) return false;
     if (group && j.group !== group) return false;
-    if (freshness === "unknown" && j.publishedAt) return false;
     if (freshness === "1" || freshness === "3") {
       if (!j.publishedAt || now - Date.parse(j.publishedAt) > Number(freshness) * DAY) return false;
     }
@@ -61,13 +60,13 @@ export default function Openings({ snapshot }: { snapshot: OpeningSnapshot }) {
         {Object.entries(TYPE_LABELS).map(([id, label]) => <option value={id} key={id}>{label}</option>)}
       </select></label>
       <label>Posting date<select value={freshness} onChange={e => { setFreshness(e.target.value); setPage(1); }}>
-        <option value="">All dates</option><option value="1">Last 24 hours</option>
-        <option value="3">Last 3 days</option><option value="unknown">Publication date unknown</option>
+        <option value="">Last 10 days</option><option value="1">Last 24 hours</option>
+        <option value="3">Last 3 days</option>
       </select></label>
-      <button type="button" className="link-button" onClick={() => { setQuery(""); setLevel("early"); setGroup(""); setFreshness(""); setPage(1); }}>Reset filters</button>
+      <button type="button" className="link-button" onClick={() => { setQuery(""); setLevel(""); setGroup(""); setFreshness(""); setPage(1); }}>Reset filters</button>
     </div>
     <p className="count" role="status">{filtered.length} matching openings</p>
-    <p className="verify-note">Levels are inferred from job titles, not confirmed eligibility. Check batch, experience and compensation on the employer's listing. A first-seen date is not a posting date.</p>
+    <p className="verify-note">Levels are inferred from job titles, not confirmed eligibility. Check batch, experience and compensation on the employer's listing. Only jobs with an employer-provided posting date within the last 10 days are shown.</p>
     {pageItems.length === 0 ? <div className="empty"><p>No matching openings in the current feeds.</p><p>Try changing your filters or <a href="/">browse the company directory</a>.</p></div> :
       <div className="opening-list">
         {pageItems.map(job => <article key={job.id} className="opening-card">
@@ -75,7 +74,7 @@ export default function Openings({ snapshot }: { snapshot: OpeningSnapshot }) {
             <p className="opening-company">{job.company} <span>{TYPE_LABELS[job.group]}</span></p>
             <h2>{job.title}</h2>
             <p className="opening-details">{job.location}{job.employment ? " · " + job.employment : ""}</p>
-            <div className="opening-tags"><span>{job.level}</span><span>{job.publishedAt ? "Posted " + formatDate(job.publishedAt) : "First seen " + formatDate(job.firstSeen)}</span></div>
+            <div className="opening-tags"><span>{job.level}</span><span>{"Posted " + formatDate(job.publishedAt)}</span></div>
           </div>
           <a className="apply opening-apply" href={job.url} target="_blank" rel="noopener noreferrer">Apply directly ↗</a>
         </article>)}
