@@ -18,7 +18,7 @@ export default function LatestOpenings() {
       <section className="hero">
         <p className="eyebrow">DIRECT FROM EMPLOYERS · INDIA & GLOBAL REMOTE</p>
         <h1>Latest openings.</h1>
-        <p className="lede">Discover technical jobs, internships and apprenticeships posted in the last 10 days, from selected public employer feeds. Apply on the company's own recruitment page.</p>
+        <p className="lede">Discover entry-level technical jobs, internships, apprenticeships and graduate programmes posted in the last 10 days. Experienced roles are available under All levels. Apply on the company's own recruitment page.</p>
       </section>
       <Openings snapshot={snapshot as OpeningSnapshot} />
       <section className="opening-sources" aria-label="Feed coverage">
