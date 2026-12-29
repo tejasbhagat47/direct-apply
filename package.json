@@ -8,7 +8,7 @@
     "check-links": "node scripts/check-links.mjs",
     "verify-reports": "node scripts/verify-links.mjs",
     "sync-openings": "node scripts/sync-openings.mjs",
-    "test-openings": "node --test scripts/sync-openings.test.mjs"
+    "test-openings": "node --test scripts/sync-openings.test.mjs scripts/opening-merge.test.mjs"
   },
   "dependencies": {
     "@vercel/analytics": "^2.0.1",
