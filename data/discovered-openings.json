@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T14:25:03.186Z",
+  "generatedAt": "2026-12-30T05:00:45.022Z",
   "jobs": [
     {
       "id": "discovery:jio:88062420",
@@ -16,24 +16,7 @@
       "publishedAt": "2026-12-28T00:00:00.000Z",
       "datePrecision": "date",
       "firstSeen": "2026-12-29T14:25:03.186Z",
-      "lastSeen": "2026-12-29T14:25:03.186Z"
-    },
-    {
-      "id": "discovery:apple:200702178-0321",
-      "requisitionId": "200702178-0321",
-      "sourceId": "discovery",
-      "company": "Apple",
-      "group": "mnc",
-      "title": "Technical Analyst - ETS",
-      "location": "Bengaluru, Karnataka, India",
-      "level": "Graduate / Entry-level",
-      "levelEvidence": "0–2 years experience",
-      "employment": "40 hours/week",
-      "url": "https://jobs.apple.com/en-in/details/200702178-0321/technical-analyst-ets",
-      "publishedAt": "2026-12-24T00:00:00.000Z",
-      "datePrecision": "date",
-      "firstSeen": "2026-12-29T14:25:03.186Z",
-      "lastSeen": "2026-12-29T14:25:03.186Z"
+      "lastSeen": "2026-12-30T05:00:45.022Z"
     },
     {
       "id": "discovery:jll:REQ557251",
@@ -50,7 +33,41 @@
       "publishedAt": "2026-12-25T00:00:00.000Z",
       "datePrecision": "relative",
       "firstSeen": "2026-12-29T14:25:03.186Z",
-      "lastSeen": "2026-12-29T14:25:03.186Z"
+      "lastSeen": "2026-12-30T05:00:45.022Z"
+    },
+    {
+      "id": "discovery:amazon:10637187",
+      "requisitionId": "10637187",
+      "sourceId": "discovery",
+      "company": "Amazon",
+      "group": "mnc",
+      "title": "System Development Engineer, Kindle Ingestion eXperience",
+      "location": "Bengaluru, Karnataka, India",
+      "level": "Graduate / Entry-level",
+      "levelEvidence": "New-graduate coding skills; infrastructure automation experience required; 1+ years DevOps preferred",
+      "employment": "Full-time",
+      "url": "https://atoz.amazon/en-us/jobs/job/10637187",
+      "publishedAt": "2026-12-24T00:00:00.000Z",
+      "datePrecision": "date",
+      "firstSeen": "2026-12-30T05:00:45.022Z",
+      "lastSeen": "2026-12-30T05:00:45.022Z"
+    },
+    {
+      "id": "discovery:apple:200702178-0321",
+      "requisitionId": "200702178-0321",
+      "sourceId": "discovery",
+      "company": "Apple",
+      "group": "mnc",
+      "title": "Technical Analyst - ETS",
+      "location": "Bengaluru, Karnataka, India",
+      "level": "Graduate / Entry-level",
+      "levelEvidence": "0–2 years experience",
+      "employment": "40 hours/week",
+      "url": "https://jobs.apple.com/en-in/details/200702178-0321/technical-analyst-ets",
+      "publishedAt": "2026-12-24T00:00:00.000Z",
+      "datePrecision": "date",
+      "firstSeen": "2026-12-29T14:25:03.186Z",
+      "lastSeen": "2026-12-30T05:00:45.022Z"
     },
     {
       "id": "discovery:genpact:JR10042312",
@@ -67,8 +84,76 @@
       "publishedAt": "2026-12-23T00:00:00.000Z",
       "datePrecision": "relative",
       "firstSeen": "2026-12-29T14:25:03.186Z",
-      "lastSeen": "2026-12-29T14:25:03.186Z",
+      "lastSeen": "2026-12-30T05:00:45.022Z",
       "expiresAt": "2027-02-01T00:00:00.000Z"
+    },
+    {
+      "id": "discovery:paypal:R0139940",
+      "requisitionId": "R0139940",
+      "sourceId": "discovery",
+      "company": "PayPal",
+      "group": "mnc",
+      "title": "Machine Learning, AI Intern",
+      "location": "Bengaluru or Chennai, India",
+      "level": "Internship",
+      "levelEvidence": "3-month AI/ML internship; no prior professional experience required; Python and LLM projects",
+      "employment": "Full-time internship; compensation not disclosed",
+      "url": "https://paypal.wd1.myworkdayjobs.com/jobs/job/Bangalore-Karnataka-India/Machine-Learning--AI-Intern_R0139940",
+      "publishedAt": "2026-12-23T00:00:00.000Z",
+      "datePrecision": "relative",
+      "firstSeen": "2026-12-30T05:00:45.022Z",
+      "lastSeen": "2026-12-30T05:00:45.022Z"
+    },
+    {
+      "id": "discovery:jio:88062455",
+      "requisitionId": "88062455",
+      "sourceId": "discovery",
+      "company": "Jio",
+      "group": "mnc",
+      "title": "Junior Engineer Information Security",
+      "location": "Guwahati, India",
+      "level": "Other",
+      "levelEvidence": "2–6 years of experience; B.E./B.Tech listed",
+      "employment": "Employment type not specified",
+      "url": "https://careers.jio.com/frmjobdescription.aspx?JBTITLE=6YyFFOwHeQjSKhvZvuOjWg%3D%3D&funcCode=B5SsmjDFtUxY18QQ2oFGsx6HRqdDb3BD&jbID=Tk%2F%2FP%2Fhyqv0gMkbLaNq%2FEQ%3D%3D",
+      "publishedAt": "2026-12-28T00:00:00.000Z",
+      "datePrecision": "date",
+      "firstSeen": "2026-12-30T05:00:45.022Z",
+      "lastSeen": "2026-12-30T05:00:45.022Z"
+    },
+    {
+      "id": "discovery:jio:88062550",
+      "requisitionId": "88062550",
+      "sourceId": "discovery",
+      "company": "Jio",
+      "group": "mnc",
+      "title": "Engineer Information Security",
+      "location": "Guwahati, India",
+      "level": "Other",
+      "levelEvidence": "3–8 years of experience; B.E./B.Tech listed",
+      "employment": "Employment type not specified",
+      "url": "https://careers.jio.com/frmjobdescription.aspx?JBTITLE=9Q6pSylcdSFZWWldZbggLQ%3D%3D&funcCode=B5SsmjDFtUxY18QQ2oFGsx6HRqdDb3BD&jbID=E6105GaS52iyZpd13L6Euw%3D%3D",
+      "publishedAt": "2026-12-28T00:00:00.000Z",
+      "datePrecision": "date",
+      "firstSeen": "2026-12-30T05:00:45.022Z",
+      "lastSeen": "2026-12-30T05:00:45.022Z"
+    },
+    {
+      "id": "discovery:apple:200701540-0321",
+      "requisitionId": "200701540-0321",
+      "sourceId": "discovery",
+      "company": "Apple",
+      "group": "mnc",
+      "title": "Site Reliability Engineer",
+      "location": "Bengaluru, Karnataka, India",
+      "level": "Other",
+      "levelEvidence": "1–2 years of systems administration, network engineering, SRE or DevOps experience",
+      "employment": "40 hours/week",
+      "url": "https://jobs.apple.com/en-in/details/200701540-0321/site-reliability-engineer?team=SFTWR",
+      "publishedAt": "2026-12-24T00:00:00.000Z",
+      "datePrecision": "date",
+      "firstSeen": "2026-12-30T05:00:45.022Z",
+      "lastSeen": "2026-12-30T05:00:45.022Z"
     }
   ]
 }
