@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T05:00:45.022Z",
+  "generatedAt": "2026-12-31T04:51:14.399Z",
   "jobs": [
     {
       "id": "discovery:jio:88062420",
@@ -16,7 +16,7 @@
       "publishedAt": "2026-12-28T00:00:00.000Z",
       "datePrecision": "date",
       "firstSeen": "2026-12-29T14:25:03.186Z",
-      "lastSeen": "2026-12-30T05:00:45.022Z"
+      "lastSeen": "2026-12-31T04:51:14.399Z"
     },
     {
       "id": "discovery:jll:REQ557251",
@@ -33,7 +33,7 @@
       "publishedAt": "2026-12-25T00:00:00.000Z",
       "datePrecision": "relative",
       "firstSeen": "2026-12-29T14:25:03.186Z",
-      "lastSeen": "2026-12-30T05:00:45.022Z"
+      "lastSeen": "2026-12-31T04:51:14.399Z"
     },
     {
       "id": "discovery:amazon:10637187",
@@ -50,7 +50,7 @@
       "publishedAt": "2026-12-24T00:00:00.000Z",
       "datePrecision": "date",
       "firstSeen": "2026-12-30T05:00:45.022Z",
-      "lastSeen": "2026-12-30T05:00:45.022Z"
+      "lastSeen": "2026-12-31T04:51:14.399Z"
     },
     {
       "id": "discovery:apple:200702178-0321",
@@ -67,7 +67,7 @@
       "publishedAt": "2026-12-24T00:00:00.000Z",
       "datePrecision": "date",
       "firstSeen": "2026-12-29T14:25:03.186Z",
-      "lastSeen": "2026-12-30T05:00:45.022Z"
+      "lastSeen": "2026-12-31T04:51:14.399Z"
     },
     {
       "id": "discovery:genpact:JR10042312",
@@ -84,7 +84,7 @@
       "publishedAt": "2026-12-23T00:00:00.000Z",
       "datePrecision": "relative",
       "firstSeen": "2026-12-29T14:25:03.186Z",
-      "lastSeen": "2026-12-30T05:00:45.022Z",
+      "lastSeen": "2026-12-31T04:51:14.399Z",
       "expiresAt": "2027-02-01T00:00:00.000Z"
     },
     {
@@ -102,7 +102,7 @@
       "publishedAt": "2026-12-23T00:00:00.000Z",
       "datePrecision": "relative",
       "firstSeen": "2026-12-30T05:00:45.022Z",
-      "lastSeen": "2026-12-30T05:00:45.022Z"
+      "lastSeen": "2026-12-31T04:51:14.399Z"
     },
     {
       "id": "discovery:jio:88062455",
@@ -119,7 +119,7 @@
       "publishedAt": "2026-12-28T00:00:00.000Z",
       "datePrecision": "date",
       "firstSeen": "2026-12-30T05:00:45.022Z",
-      "lastSeen": "2026-12-30T05:00:45.022Z"
+      "lastSeen": "2026-12-31T04:51:14.399Z"
     },
     {
       "id": "discovery:jio:88062550",
@@ -136,7 +136,7 @@
       "publishedAt": "2026-12-28T00:00:00.000Z",
       "datePrecision": "date",
       "firstSeen": "2026-12-30T05:00:45.022Z",
-      "lastSeen": "2026-12-30T05:00:45.022Z"
+      "lastSeen": "2026-12-31T04:51:14.399Z"
     },
     {
       "id": "discovery:apple:200701540-0321",
@@ -153,7 +153,76 @@
       "publishedAt": "2026-12-24T00:00:00.000Z",
       "datePrecision": "date",
       "firstSeen": "2026-12-30T05:00:45.022Z",
-      "lastSeen": "2026-12-30T05:00:45.022Z"
+      "lastSeen": "2026-12-31T04:51:14.399Z"
+    },
+    {
+      "id": "discovery:american-express:26018044",
+      "requisitionId": "26018044",
+      "sourceId": "discovery",
+      "company": "American Express",
+      "group": "mnc",
+      "title": "Analyst - Data Science (Gen AI)",
+      "location": "Gurugram, Haryana, India",
+      "level": "Graduate / Entry-level",
+      "levelEvidence": "0–3 years; relevant GenAI project, internship or work experience; technical bachelor's or master's degree",
+      "employment": "Full-time, hybrid; evening shift",
+      "url": "https://careers.americanexpress.com/en/sites/CX_1/job/26018044",
+      "publishedAt": "2026-12-29T00:00:00.000Z",
+      "datePrecision": "date",
+      "firstSeen": "2026-12-31T04:51:14.399Z",
+      "lastSeen": "2026-12-31T04:51:14.399Z",
+      "expiresAt": "2027-01-05T00:00:00.000Z"
+    },
+    {
+      "id": "discovery:jio:88011851",
+      "requisitionId": "88011851",
+      "sourceId": "discovery",
+      "company": "Jio",
+      "group": "mnc",
+      "title": "Software Development Engineer I",
+      "location": "Mumbai, Maharashtra, India",
+      "level": "Graduate / Entry-level",
+      "levelEvidence": "0–3 years; B.E./B.Tech, preferably CS, IT or ECE",
+      "employment": "Employment type not specified",
+      "url": "https://careers.jio.com/frmjobdescription.aspx?JBTITLE=iUbw6zAQXDo3Q3aFBizc2g%3D%3D&funcCode=am1AraTXtX4%2FW%2FEJK6dzzw%3D%3D&jbID=KR8rBX2UtFRGqzfk0McfrQ%3D%3D",
+      "publishedAt": "2026-12-23T00:00:00.000Z",
+      "datePrecision": "date",
+      "firstSeen": "2026-12-31T04:51:14.399Z",
+      "lastSeen": "2026-12-31T04:51:14.399Z"
+    },
+    {
+      "id": "discovery:deloitte:111207",
+      "requisitionId": "111207",
+      "sourceId": "discovery",
+      "company": "Deloitte",
+      "group": "mnc",
+      "title": "Associate Analyst - Automation Testing",
+      "location": "Bengaluru, Karnataka, India",
+      "level": "Graduate / Entry-level",
+      "levelEvidence": "0–2 years; B.E./B.Tech; web and API test automation",
+      "employment": "Employment type not specified",
+      "url": "https://southasiacareers.deloitte.com/job/Bengaluru-T%26amp%3BT-Automation-Testing-Associate-Analyst-Quality-Bengaluru-Engineering/59048844/",
+      "publishedAt": "2026-12-23T00:00:00.000Z",
+      "datePrecision": "date",
+      "firstSeen": "2026-12-31T04:51:14.399Z",
+      "lastSeen": "2026-12-31T04:51:14.399Z"
+    },
+    {
+      "id": "discovery:amazon:10639027",
+      "requisitionId": "10639027",
+      "sourceId": "discovery",
+      "company": "Amazon",
+      "group": "mnc",
+      "title": "Sr. SDE - Legal Technologies (Generative AI)",
+      "location": "Bengaluru, Karnataka, India",
+      "level": "Other",
+      "levelEvidence": "5+ years non-internship software development and architecture; team leadership experience",
+      "employment": "Full-time",
+      "url": "https://atoz.amazon/en-us/jobs/job/10639027",
+      "publishedAt": "2026-12-30T00:00:00.000Z",
+      "datePrecision": "date",
+      "firstSeen": "2026-12-31T04:51:14.399Z",
+      "lastSeen": "2026-12-31T04:51:14.399Z"
     }
   ]
 }
