@@ -1,134 +1,246 @@
 {
-  "generatedAt": "2026-12-31T11:28:33.440Z",
+  "generatedAt": "2027-01-01T11:43:46.080Z",
   "sources": [
     {
       "id": "cloudflare",
       "name": "Cloudflare",
       "status": "ok",
-      "lastChecked": "2026-12-31T11:28:33.440Z",
+      "lastChecked": "2027-01-01T11:43:46.080Z",
       "count": 0
     },
     {
       "id": "stripe",
       "name": "Stripe",
       "status": "ok",
-      "lastChecked": "2026-12-31T11:28:33.440Z",
+      "lastChecked": "2027-01-01T11:43:46.080Z",
       "count": 0
     },
     {
       "id": "datadog",
       "name": "Datadog",
       "status": "ok",
-      "lastChecked": "2026-12-31T11:28:33.440Z",
+      "lastChecked": "2027-01-01T11:43:46.080Z",
       "count": 0
     },
     {
       "id": "databricks",
       "name": "Databricks",
       "status": "ok",
-      "lastChecked": "2026-12-31T11:28:33.440Z",
+      "lastChecked": "2027-01-01T11:43:46.080Z",
       "count": 2
     },
     {
       "id": "celonis",
       "name": "Celonis",
       "status": "ok",
-      "lastChecked": "2026-12-31T11:28:33.440Z",
+      "lastChecked": "2027-01-01T11:43:46.080Z",
       "count": 0
     },
     {
       "id": "rubrik",
       "name": "Rubrik",
       "status": "ok",
-      "lastChecked": "2026-12-31T11:28:33.440Z",
+      "lastChecked": "2027-01-01T11:43:46.080Z",
       "count": 2
     },
     {
       "id": "canonical",
       "name": "Canonical",
       "status": "ok",
-      "lastChecked": "2026-12-31T11:28:33.440Z",
+      "lastChecked": "2027-01-01T11:43:46.080Z",
       "count": 0
     },
     {
       "id": "razorpay",
       "name": "Razorpay",
       "status": "ok",
-      "lastChecked": "2026-12-31T11:28:33.440Z",
+      "lastChecked": "2027-01-01T11:43:46.080Z",
       "count": 1
     },
     {
       "id": "bosch",
       "name": "Bosch",
       "status": "ok",
-      "lastChecked": "2026-12-31T11:28:33.440Z",
-      "count": 10
+      "lastChecked": "2027-01-01T11:43:46.080Z",
+      "count": 2
     },
     {
       "id": "freshworks",
       "name": "Freshworks",
       "status": "ok",
-      "lastChecked": "2026-12-31T11:28:33.440Z",
+      "lastChecked": "2027-01-01T11:43:46.080Z",
       "count": 0
     },
     {
       "id": "qad",
       "name": "QAD",
       "status": "ok",
-      "lastChecked": "2026-12-31T11:28:33.440Z",
+      "lastChecked": "2027-01-01T11:43:46.080Z",
       "count": 1
     },
     {
       "id": "mongodb",
       "name": "MongoDB",
       "status": "ok",
-      "lastChecked": "2026-12-31T11:28:33.440Z",
-      "count": 4
+      "lastChecked": "2027-01-01T11:43:46.080Z",
+      "count": 3
     },
     {
       "id": "arista",
       "name": "Arista Networks",
       "status": "ok",
-      "lastChecked": "2026-12-31T11:28:33.440Z",
+      "lastChecked": "2027-01-01T11:43:46.080Z",
       "count": 2
     },
     {
       "id": "nielseniq",
       "name": "NielsenIQ",
       "status": "ok",
-      "lastChecked": "2026-12-31T11:28:33.440Z",
-      "count": 6
+      "lastChecked": "2027-01-01T11:43:46.080Z",
+      "count": 10
     },
     {
       "id": "experian",
       "name": "Experian",
       "status": "ok",
-      "lastChecked": "2026-12-31T11:28:33.440Z",
-      "count": 3
+      "lastChecked": "2027-01-01T11:43:46.080Z",
+      "count": 1
     },
     {
       "id": "sutherland",
       "name": "Sutherland",
       "status": "ok",
-      "lastChecked": "2026-12-31T11:28:33.440Z",
-      "count": 4
+      "lastChecked": "2027-01-01T11:43:46.080Z",
+      "count": 2
     },
     {
       "id": "western-digital",
       "name": "Western Digital",
       "status": "ok",
-      "lastChecked": "2026-12-31T11:28:33.440Z",
+      "lastChecked": "2027-01-01T11:43:46.080Z",
       "count": 1
     },
     {
       "id": "eurofins",
       "name": "Eurofins",
       "status": "ok",
-      "lastChecked": "2026-12-31T11:28:33.440Z",
-      "count": 18
+      "lastChecked": "2027-01-01T11:43:46.080Z",
+      "count": 16
     }
   ],
   "jobs": [
+    {
+      "id": "nielseniq:744000169542074",
+      "requisitionId": "74be4465-727a-4181-a784-cc010d90c740",
+      "sourceId": "nielseniq",
+      "company": "NielsenIQ",
+      "group": "mnc",
+      "title": "Associate Data Scientist",
+      "location": "Pune, MH, India",
+      "level": "Other",
+      "levelEvidence": "Experienced or other career level",
+      "employment": "Full-time",
+      "url": "https://jobs.smartrecruiters.com/NielsenIQ/744000169542074-associate-data-scientist",
+      "publishedAt": "2026-12-31T19:19:58.223Z",
+      "firstSeen": "2027-01-01T11:43:46.080Z",
+      "lastSeen": "2027-01-01T11:43:46.080Z"
+    },
+    {
+      "id": "nielseniq:744000169518139",
+      "requisitionId": "4d7060be-939e-40c5-9a6d-2f5f99041630",
+      "sourceId": "nielseniq",
+      "company": "NielsenIQ",
+      "group": "mnc",
+      "title": "Senior Product Manager - Data Science & Measurement",
+      "location": "Chennai, TN, India",
+      "level": "Other",
+      "levelEvidence": "Posting mentions 6+ years experience; check requirements",
+      "employment": "Full-time",
+      "url": "https://jobs.smartrecruiters.com/NielsenIQ/744000169518139-senior-product-manager-data-science-measurement",
+      "publishedAt": "2026-12-31T12:37:42.931Z",
+      "firstSeen": "2027-01-01T11:43:46.080Z",
+      "lastSeen": "2027-01-01T11:43:46.080Z"
+    },
+    {
+      "id": "nielseniq:744000169518008",
+      "requisitionId": "b31554f8-c7b6-41ec-bd50-ba77a4126c3f",
+      "sourceId": "nielseniq",
+      "company": "NielsenIQ",
+      "group": "mnc",
+      "title": "Data Scientist",
+      "location": "Vadodara, GJ, India",
+      "level": "Other",
+      "levelEvidence": "Experienced or other career level",
+      "employment": "Full-time",
+      "url": "https://jobs.smartrecruiters.com/NielsenIQ/744000169518008-data-scientist",
+      "publishedAt": "2026-12-31T12:35:40.885Z",
+      "firstSeen": "2027-01-01T11:43:46.080Z",
+      "lastSeen": "2027-01-01T11:43:46.080Z"
+    },
+    {
+      "id": "nielseniq:744000169517948",
+      "requisitionId": "84355dd3-2ed6-404e-9342-16bb9834fdf2",
+      "sourceId": "nielseniq",
+      "company": "NielsenIQ",
+      "group": "mnc",
+      "title": "Senior Data Scientist",
+      "location": "Vadodara, GJ, India",
+      "level": "Other",
+      "levelEvidence": "Experienced or other career level",
+      "employment": "Full-time",
+      "url": "https://jobs.smartrecruiters.com/NielsenIQ/744000169517948-senior-data-scientist",
+      "publishedAt": "2026-12-31T12:35:22.038Z",
+      "firstSeen": "2027-01-01T11:43:46.080Z",
+      "lastSeen": "2027-01-01T11:43:46.080Z"
+    },
+    {
+      "id": "nielseniq:744000169517888",
+      "requisitionId": "ee051691-f7c5-4e04-9ac4-9d8c92ae4224",
+      "sourceId": "nielseniq",
+      "company": "NielsenIQ",
+      "group": "mnc",
+      "title": "Principal Data Scientist",
+      "location": "Vadodara, GJ, India",
+      "level": "Other",
+      "levelEvidence": "Experienced or other career level",
+      "employment": "Full-time",
+      "url": "https://jobs.smartrecruiters.com/NielsenIQ/744000169517888-principal-data-scientist",
+      "publishedAt": "2026-12-31T12:35:03.839Z",
+      "firstSeen": "2027-01-01T11:43:46.080Z",
+      "lastSeen": "2027-01-01T11:43:46.080Z"
+    },
+    {
+      "id": "nielseniq:744000169517628",
+      "requisitionId": "6ee92873-e368-41a9-99eb-1585800241c8",
+      "sourceId": "nielseniq",
+      "company": "NielsenIQ",
+      "group": "mnc",
+      "title": "Sr. Data Scientist",
+      "location": "Vadodara, GJ, India",
+      "level": "Other",
+      "levelEvidence": "Experienced or other career level",
+      "employment": "Full-time",
+      "url": "https://jobs.smartrecruiters.com/NielsenIQ/744000169517628-sr-data-scientist",
+      "publishedAt": "2026-12-31T12:29:18.810Z",
+      "firstSeen": "2027-01-01T11:43:46.080Z",
+      "lastSeen": "2027-01-01T11:43:46.080Z"
+    },
+    {
+      "id": "nielseniq:744000169517479",
+      "requisitionId": "af942301-e6d8-4f35-888b-6ec3f7767797",
+      "sourceId": "nielseniq",
+      "company": "NielsenIQ",
+      "group": "mnc",
+      "title": "Junior Technology Support Engineer",
+      "location": "Pune, MH, India",
+      "level": "Graduate / Entry-level",
+      "levelEvidence": "Posting mentions 1–3 years experience; check requirements",
+      "employment": "Full-time",
+      "url": "https://jobs.smartrecruiters.com/NielsenIQ/744000169517479-junior-technology-support-engineer",
+      "publishedAt": "2026-12-31T12:18:48.893Z",
+      "firstSeen": "2027-01-01T11:43:46.080Z",
+      "lastSeen": "2027-01-01T11:43:46.080Z"
+    },
     {
       "id": "nielseniq:744000169514569",
       "requisitionId": "c5a12442-2d79-4a65-b5e0-512d5b1b4121",
@@ -143,23 +255,7 @@
       "url": "https://jobs.smartrecruiters.com/NielsenIQ/744000169514569-senior-learning-technology-innovation-consultant",
       "publishedAt": "2026-12-31T11:21:05.513Z",
       "firstSeen": "2026-12-31T11:28:33.440Z",
-      "lastSeen": "2026-12-31T11:28:33.440Z"
-    },
-    {
-      "id": "nielseniq:744000169510975",
-      "requisitionId": "af942301-e6d8-4f35-888b-6ec3f7767797",
-      "sourceId": "nielseniq",
-      "company": "NielsenIQ",
-      "group": "mnc",
-      "title": "Junior Technology Support Engineer",
-      "location": "Pune, MH, India",
-      "level": "Graduate / Entry-level",
-      "levelEvidence": "Posting mentions 1–3 years experience; check requirements",
-      "employment": "Full-time",
-      "url": "https://jobs.smartrecruiters.com/NielsenIQ/744000169510975-junior-technology-support-engineer",
-      "publishedAt": "2026-12-31T10:39:56.188Z",
-      "firstSeen": "2026-12-31T11:28:33.440Z",
-      "lastSeen": "2026-12-31T11:28:33.440Z"
+      "lastSeen": "2027-01-01T11:43:46.080Z"
     },
     {
       "id": "bosch:744000169502229",
@@ -175,7 +271,7 @@
       "url": "https://jobs.smartrecruiters.com/BoschGroup/744000169502229-group-leader-of-technical-support-and-services",
       "publishedAt": "2026-12-31T09:14:40.935Z",
       "firstSeen": "2026-12-31T11:28:33.440Z",
-      "lastSeen": "2026-12-31T11:28:33.440Z"
+      "lastSeen": "2027-01-01T11:43:46.080Z"
     },
     {
       "id": "nielseniq:744000169500299",
@@ -191,7 +287,7 @@
       "url": "https://jobs.smartrecruiters.com/NielsenIQ/744000169500299-ai-analyst-bi",
       "publishedAt": "2026-12-31T08:52:11.162Z",
       "firstSeen": "2026-12-31T11:28:33.440Z",
-      "lastSeen": "2026-12-31T11:28:33.440Z"
+      "lastSeen": "2027-01-01T11:43:46.080Z"
     },
     {
       "id": "nielseniq:744000169495019",
@@ -207,7 +303,7 @@
       "url": "https://jobs.smartrecruiters.com/NielsenIQ/744000169495019-principal-software-engineer",
       "publishedAt": "2026-12-31T06:58:33.088Z",
       "firstSeen": "2026-12-31T11:28:33.440Z",
-      "lastSeen": "2026-12-31T11:28:33.440Z"
+      "lastSeen": "2027-01-01T11:43:46.080Z"
     },
     {
       "id": "databricks:9004186002",
@@ -223,39 +319,7 @@
       "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=9004186002",
       "publishedAt": "2026-12-31T02:54:37.000Z",
       "firstSeen": "2026-12-31T11:28:33.440Z",
-      "lastSeen": "2026-12-31T11:28:33.440Z"
-    },
-    {
-      "id": "nielseniq:744000169392610",
-      "requisitionId": "2225e43a-d102-410d-bebe-79f4d1d5c5bb",
-      "sourceId": "nielseniq",
-      "company": "NielsenIQ",
-      "group": "mnc",
-      "title": "Software Test Engineer",
-      "location": "Chennai, TN, India",
-      "level": "Graduate / Entry-level",
-      "levelEvidence": "Posting mentions 1–3 years experience; check requirements",
-      "employment": "Full-time",
-      "url": "https://jobs.smartrecruiters.com/NielsenIQ/744000169392610-software-test-engineer",
-      "publishedAt": "2026-12-30T12:44:37.442Z",
-      "firstSeen": "2026-12-31T11:28:33.440Z",
-      "lastSeen": "2026-12-31T11:28:33.440Z"
-    },
-    {
-      "id": "nielseniq:744000169392689",
-      "requisitionId": "6640978b-a32f-4b45-8b16-a9a07088a384",
-      "sourceId": "nielseniq",
-      "company": "NielsenIQ",
-      "group": "mnc",
-      "title": "Senior Data Engineer",
-      "location": "Pune, MH, India",
-      "level": "Other",
-      "levelEvidence": "Posting mentions 6+ years experience; check requirements",
-      "employment": "Full-time",
-      "url": "https://jobs.smartrecruiters.com/NielsenIQ/744000169392689-senior-data-engineer",
-      "publishedAt": "2026-12-30T12:40:24.109Z",
-      "firstSeen": "2026-12-31T11:28:33.440Z",
-      "lastSeen": "2026-12-31T11:28:33.440Z"
+      "lastSeen": "2027-01-01T11:43:46.080Z"
     },
     {
       "id": "eurofins:744000169270939",
@@ -271,7 +335,7 @@
       "url": "https://jobs.smartrecruiters.com/Eurofins/744000169270939-dot-net-fullstack-developer-angular-",
       "publishedAt": "2026-12-29T18:29:16.773Z",
       "firstSeen": "2026-12-30T11:10:54.132Z",
-      "lastSeen": "2026-12-31T11:28:33.440Z"
+      "lastSeen": "2027-01-01T11:43:46.080Z"
     },
     {
       "id": "eurofins:744000169227491",
@@ -287,7 +351,7 @@
       "url": "https://jobs.smartrecruiters.com/Eurofins/744000169227491-sr-qa-test-engineer",
       "publishedAt": "2026-12-29T12:58:44.510Z",
       "firstSeen": "2026-12-29T14:13:52.836Z",
-      "lastSeen": "2026-12-31T11:28:33.440Z"
+      "lastSeen": "2027-01-01T11:43:46.080Z"
     },
     {
       "id": "qad:744000169188319",
@@ -303,7 +367,7 @@
       "url": "https://jobs.smartrecruiters.com/QADInc/744000169188319-director-security-program-management",
       "publishedAt": "2026-12-29T04:52:33.895Z",
       "firstSeen": "2026-12-29T13:59:06.529Z",
-      "lastSeen": "2026-12-31T11:28:33.440Z"
+      "lastSeen": "2027-01-01T11:43:46.080Z"
     },
     {
       "id": "mongodb:8358109",
@@ -319,7 +383,7 @@
       "url": "https://www.mongodb.com/careers/job/?gh_jid=8358109",
       "publishedAt": "2026-12-28T15:53:50.000Z",
       "firstSeen": "2026-12-29T14:13:52.836Z",
-      "lastSeen": "2026-12-31T11:28:33.440Z"
+      "lastSeen": "2027-01-01T11:43:46.080Z"
     },
     {
       "id": "eurofins:744000169131709",
@@ -335,7 +399,7 @@
       "url": "https://jobs.smartrecruiters.com/Eurofins/744000169131709-lead-engineer-net-angular-",
       "publishedAt": "2026-12-28T15:19:43.629Z",
       "firstSeen": "2026-12-29T14:13:52.836Z",
-      "lastSeen": "2026-12-31T11:28:33.440Z"
+      "lastSeen": "2027-01-01T11:43:46.080Z"
     },
     {
       "id": "eurofins:744000169104399",
@@ -351,7 +415,7 @@
       "url": "https://jobs.smartrecruiters.com/Eurofins/744000169104399-senior-product-sustenance-engineer-net-support-azure-sql-",
       "publishedAt": "2026-12-28T11:27:15.081Z",
       "firstSeen": "2026-12-29T14:13:52.836Z",
-      "lastSeen": "2026-12-31T11:28:33.440Z"
+      "lastSeen": "2027-01-01T11:43:46.080Z"
     },
     {
       "id": "razorpay:4767143005",
@@ -367,7 +431,7 @@
       "url": "https://job-boards.greenhouse.io/razorpaysoftwareprivatelimited/jobs/4767143005",
       "publishedAt": "2026-12-28T10:17:23.000Z",
       "firstSeen": "2026-12-29T13:54:04.408Z",
-      "lastSeen": "2026-12-31T11:28:33.440Z"
+      "lastSeen": "2027-01-01T11:43:46.080Z"
     },
     {
       "id": "experian:744000169078819",
@@ -383,7 +447,7 @@
       "url": "https://jobs.smartrecruiters.com/Experian/744000169078819-senior-analyst-data-operations",
       "publishedAt": "2026-12-28T06:57:57.009Z",
       "firstSeen": "2026-12-29T14:13:52.836Z",
-      "lastSeen": "2026-12-31T11:28:33.440Z"
+      "lastSeen": "2027-01-01T11:43:46.080Z"
     },
     {
       "id": "sutherland:744000168917450",
@@ -399,7 +463,7 @@
       "url": "https://jobs.smartrecruiters.com/Sutherland/744000168917450-technical-support-specialist-tss-",
       "publishedAt": "2026-12-24T18:40:15.802Z",
       "firstSeen": "2026-12-29T14:13:52.836Z",
-      "lastSeen": "2026-12-31T11:28:33.440Z"
+      "lastSeen": "2027-01-01T11:43:46.080Z"
     },
     {
       "id": "sutherland:744000168890109",
@@ -415,7 +479,7 @@
       "url": "https://jobs.smartrecruiters.com/Sutherland/744000168890109-forward-deployed-engineer-fde-l3",
       "publishedAt": "2026-12-24T12:07:21.192Z",
       "firstSeen": "2026-12-29T14:13:52.836Z",
-      "lastSeen": "2026-12-31T11:28:33.440Z"
+      "lastSeen": "2027-01-01T11:43:46.080Z"
     },
     {
       "id": "databricks:8998855002",
@@ -431,7 +495,7 @@
       "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8998855002",
       "publishedAt": "2026-12-24T10:39:35.000Z",
       "firstSeen": "2026-12-29T13:54:04.408Z",
-      "lastSeen": "2026-12-31T11:28:33.440Z"
+      "lastSeen": "2027-01-01T11:43:46.080Z"
     },
     {
       "id": "eurofins:744000168864130",
@@ -447,7 +511,7 @@
       "url": "https://jobs.smartrecruiters.com/Eurofins/744000168864130-infrastructure-windows-it-system-engineer",
       "publishedAt": "2026-12-24T08:42:36.015Z",
       "firstSeen": "2026-12-29T14:13:52.836Z",
-      "lastSeen": "2026-12-31T11:28:33.440Z"
+      "lastSeen": "2027-01-01T11:43:46.080Z"
     },
     {
       "id": "eurofins:744000168864230",
@@ -463,7 +527,7 @@
       "url": "https://jobs.smartrecruiters.com/Eurofins/744000168864230-infrastructure-it-database-engineer",
       "publishedAt": "2026-12-24T08:39:30.780Z",
       "firstSeen": "2026-12-29T14:13:52.836Z",
-      "lastSeen": "2026-12-31T11:28:33.440Z"
+      "lastSeen": "2027-01-01T11:43:46.080Z"
     },
     {
       "id": "eurofins:744000168863769",
@@ -479,7 +543,7 @@
       "url": "https://jobs.smartrecruiters.com/Eurofins/744000168863769-infrastructure-it-network-engineer",
       "publishedAt": "2026-12-24T08:37:03.291Z",
       "firstSeen": "2026-12-29T14:13:52.836Z",
-      "lastSeen": "2026-12-31T11:28:33.440Z"
+      "lastSeen": "2027-01-01T11:43:46.080Z"
     },
     {
       "id": "arista:744000168790995",
@@ -495,7 +559,7 @@
       "url": "https://jobs.smartrecruiters.com/AristaNetworks/744000168790995-it-business-analyst-ii",
       "publishedAt": "2026-12-23T17:29:50.615Z",
       "firstSeen": "2026-12-29T14:13:52.836Z",
-      "lastSeen": "2026-12-31T11:28:33.440Z"
+      "lastSeen": "2027-01-01T11:43:46.080Z"
     },
     {
       "id": "rubrik:8486849",
@@ -511,7 +575,7 @@
       "url": "https://www.rubrik.com/company/careers/departments/job.8486849?gh_jid=8486849",
       "publishedAt": "2026-12-23T12:59:03.000Z",
       "firstSeen": "2026-12-29T13:56:07.498Z",
-      "lastSeen": "2026-12-31T11:28:33.440Z"
+      "lastSeen": "2027-01-01T11:43:46.080Z"
     },
     {
       "id": "mongodb:8511249",
@@ -527,7 +591,7 @@
       "url": "https://www.mongodb.com/careers/job/?gh_jid=8511249",
       "publishedAt": "2026-12-23T12:54:36.000Z",
       "firstSeen": "2026-12-29T14:13:52.836Z",
-      "lastSeen": "2026-12-31T11:28:33.440Z"
+      "lastSeen": "2027-01-01T11:43:46.080Z"
     },
     {
       "id": "mongodb:8511228",
@@ -543,7 +607,7 @@
       "url": "https://www.mongodb.com/careers/job/?gh_jid=8511228",
       "publishedAt": "2026-12-23T12:39:22.000Z",
       "firstSeen": "2026-12-29T14:13:52.836Z",
-      "lastSeen": "2026-12-31T11:28:33.440Z"
+      "lastSeen": "2027-01-01T11:43:46.080Z"
     },
     {
       "id": "rubrik:8486852",
@@ -559,7 +623,7 @@
       "url": "https://www.rubrik.com/company/careers/departments/job.8486852?gh_jid=8486852",
       "publishedAt": "2026-12-23T10:20:08.000Z",
       "firstSeen": "2026-12-29T13:56:07.498Z",
-      "lastSeen": "2026-12-31T11:28:33.440Z"
+      "lastSeen": "2027-01-01T11:43:46.080Z"
     },
     {
       "id": "bosch:744000168678530",
@@ -575,7 +639,7 @@
       "url": "https://jobs.smartrecruiters.com/BoschGroup/744000168678530-software-engineer-full-stack",
       "publishedAt": "2026-12-23T05:01:59.148Z",
       "firstSeen": "2026-12-29T13:59:06.529Z",
-      "lastSeen": "2026-12-31T11:28:33.440Z"
+      "lastSeen": "2027-01-01T11:43:46.080Z"
     },
     {
       "id": "western-digital:744000168678599",
@@ -591,7 +655,7 @@
       "url": "https://jobs.smartrecruiters.com/WesternDigital/744000168678599-principal-engineer-data-analytics-engineering",
       "publishedAt": "2026-12-23T05:00:43.214Z",
       "firstSeen": "2026-12-29T14:13:52.836Z",
-      "lastSeen": "2026-12-31T11:28:33.440Z"
+      "lastSeen": "2027-01-01T11:43:46.080Z"
     },
     {
       "id": "arista:744000168568008",
@@ -607,199 +671,7 @@
       "url": "https://jobs.smartrecruiters.com/AristaNetworks/744000168568008-salesforce-support-engineer-techno-functional-",
       "publishedAt": "2026-12-22T15:58:56.274Z",
       "firstSeen": "2026-12-29T14:13:52.836Z",
-      "lastSeen": "2026-12-31T11:28:33.440Z"
-    },
-    {
-      "id": "bosch:744000168498503",
-      "requisitionId": "cd3eabf7-64bd-4715-ba92-d4eb481cd7b4",
-      "sourceId": "bosch",
-      "company": "Bosch",
-      "group": "mnc",
-      "title": "Senior EMC Design Engineer - COB",
-      "location": "coimbatore, , India",
-      "level": "Other",
-      "levelEvidence": "Experienced or other career level",
-      "employment": "Full-time",
-      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000168498503-senior-emc-design-engineer-cob",
-      "publishedAt": "2026-12-22T11:10:39.498Z",
-      "firstSeen": "2026-12-29T13:59:06.529Z",
-      "lastSeen": "2026-12-31T11:28:33.440Z"
-    },
-    {
-      "id": "eurofins:744000168478240",
-      "requisitionId": "42308fdb-cb14-4d81-8c9a-a7d33cebeb7b",
-      "sourceId": "eurofins",
-      "company": "Eurofins",
-      "group": "mnc",
-      "title": "Senior Software Engineer",
-      "location": "Bengaluru, KA, India",
-      "level": "Other",
-      "levelEvidence": "Experienced or other career level",
-      "employment": "Full-time",
-      "url": "https://jobs.smartrecruiters.com/Eurofins/744000168478240-senior-software-engineer",
-      "publishedAt": "2026-12-22T09:21:09.359Z",
-      "firstSeen": "2026-12-29T14:13:52.836Z",
-      "lastSeen": "2026-12-31T11:28:33.440Z"
-    },
-    {
-      "id": "mongodb:8237571",
-      "requisitionId": "3564600",
-      "sourceId": "mongodb",
-      "company": "MongoDB",
-      "group": "mnc",
-      "title": "Senior Data Analyst",
-      "location": "Gurugram",
-      "level": "Other",
-      "levelEvidence": "Experienced or other career level",
-      "employment": "Full-time",
-      "url": "https://www.mongodb.com/careers/job/?gh_jid=8237571",
-      "publishedAt": "2026-12-22T08:58:56.000Z",
-      "firstSeen": "2026-12-29T14:13:52.836Z",
-      "lastSeen": "2026-12-31T11:28:33.440Z"
-    },
-    {
-      "id": "sutherland:744000168472459",
-      "requisitionId": "ab97f59e-9c59-4f59-82f3-17cb7b24761b",
-      "sourceId": "sutherland",
-      "company": "Sutherland",
-      "group": "mnc",
-      "title": "Engineer - Data & Analytics",
-      "location": "Bengaluru, KA, India",
-      "level": "Other",
-      "levelEvidence": "Posting mentions 4+ years experience; check requirements",
-      "employment": "Full-time",
-      "url": "https://jobs.smartrecruiters.com/Sutherland/744000168472459-engineer-data-analytics",
-      "publishedAt": "2026-12-22T08:43:49.751Z",
-      "firstSeen": "2026-12-29T14:13:52.836Z",
-      "lastSeen": "2026-12-31T11:28:33.440Z"
-    },
-    {
-      "id": "bosch:744000168461099",
-      "requisitionId": "36ec0749-f85e-41a9-84ad-58ccda6227fc",
-      "sourceId": "bosch",
-      "company": "Bosch",
-      "group": "mnc",
-      "title": "MES Application Engineer-ECF2",
-      "location": "bengaluru, , India",
-      "level": "Associate",
-      "levelEvidence": "Associate title; experience unclear",
-      "employment": "Full-time",
-      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000168461099-mes-application-engineer-ecf2",
-      "publishedAt": "2026-12-22T07:14:19.393Z",
-      "firstSeen": "2026-12-29T13:59:06.529Z",
-      "lastSeen": "2026-12-31T11:28:33.440Z"
-    },
-    {
-      "id": "experian:744000168453590",
-      "requisitionId": "7db533b6-95c9-4ae4-866f-14add84412e4",
-      "sourceId": "experian",
-      "company": "Experian",
-      "group": "mnc",
-      "title": "Senior Manager, Platform Engineering",
-      "location": "Hyderabad, , India",
-      "level": "Other",
-      "levelEvidence": "Posting mentions 12+ years experience; check requirements",
-      "employment": "Full-time",
-      "url": "https://jobs.smartrecruiters.com/Experian/744000168453590-senior-manager-platform-engineering",
-      "publishedAt": "2026-12-22T05:41:50.061Z",
-      "firstSeen": "2026-12-29T14:13:52.836Z",
-      "lastSeen": "2026-12-31T11:28:33.440Z"
-    },
-    {
-      "id": "sutherland:744000168453429",
-      "requisitionId": "b629377d-912f-4e76-b6a8-fdc66175c957",
-      "sourceId": "sutherland",
-      "company": "Sutherland",
-      "group": "mnc",
-      "title": "Associate AI Architect",
-      "location": "Hyderabad, //TS, India",
-      "level": "Other",
-      "levelEvidence": "Experienced or other career level",
-      "employment": "Full-time",
-      "url": "https://jobs.smartrecruiters.com/Sutherland/744000168453429-associate-ai-architect",
-      "publishedAt": "2026-12-22T05:22:51.196Z",
-      "firstSeen": "2026-12-29T14:13:52.836Z",
-      "lastSeen": "2026-12-31T11:28:33.440Z"
-    },
-    {
-      "id": "bosch:744000168448664",
-      "requisitionId": "6a6d353e-74cb-4bdc-a30a-e164d71141e2",
-      "sourceId": "bosch",
-      "company": "Bosch",
-      "group": "mnc",
-      "title": "eAxle validation engineer",
-      "location": "Bengaluru, Karnataka, India",
-      "level": "Other",
-      "levelEvidence": "Experienced or other career level",
-      "employment": "Full-time",
-      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000168448664-eaxle-validation-engineer",
-      "publishedAt": "2026-12-22T03:37:46.163Z",
-      "firstSeen": "2026-12-29T13:59:06.529Z",
-      "lastSeen": "2026-12-31T11:28:33.440Z"
-    },
-    {
-      "id": "bosch:744000168445649",
-      "requisitionId": "6da589e6-3c42-441f-96e3-5cbaa0bf74ca",
-      "sourceId": "bosch",
-      "company": "Bosch",
-      "group": "mnc",
-      "title": "eAxle Function Safety Engineer",
-      "location": "Bengaluru, Karnataka, India",
-      "level": "Other",
-      "levelEvidence": "Posting mentions 8+ years experience; check requirements",
-      "employment": "Full-time",
-      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000168445649-eaxle-function-safety-engineer-",
-      "publishedAt": "2026-12-22T03:33:52.851Z",
-      "firstSeen": "2026-12-29T13:59:06.529Z",
-      "lastSeen": "2026-12-31T11:28:33.440Z"
-    },
-    {
-      "id": "bosch:744000168426502",
-      "requisitionId": "8caac300-e2f7-4c81-ac90-d9b5b7ba27a9",
-      "sourceId": "bosch",
-      "company": "Bosch",
-      "group": "mnc",
-      "title": "eAxle EMC & HV safety engineer",
-      "location": "Bengaluru, Karnataka, India",
-      "level": "Other",
-      "levelEvidence": "Posting mentions 5+ years experience; check requirements",
-      "employment": "Full-time",
-      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000168426502-eaxle-emc-hv-safety-engineer",
-      "publishedAt": "2026-12-22T03:12:59.515Z",
-      "firstSeen": "2026-12-29T13:59:06.529Z",
-      "lastSeen": "2026-12-31T11:28:33.440Z"
-    },
-    {
-      "id": "bosch:744000168222449",
-      "requisitionId": "42253143-d904-40eb-bac2-fae44968e3e4",
-      "sourceId": "bosch",
-      "company": "Bosch",
-      "group": "mnc",
-      "title": "AWS DevOps Support for BHC APAC - HC",
-      "location": "coimbatore, , India",
-      "level": "Other",
-      "levelEvidence": "Experienced or other career level",
-      "employment": "Full-time",
-      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000168222449-aws-devops-support-for-bhc-apac-hc",
-      "publishedAt": "2026-12-21T12:37:27.275Z",
-      "firstSeen": "2026-12-29T13:59:06.529Z",
-      "lastSeen": "2026-12-31T11:28:33.440Z"
-    },
-    {
-      "id": "experian:744000168216559",
-      "requisitionId": "16de1855-d8c5-4e31-bba3-dc89c791fc92",
-      "sourceId": "experian",
-      "company": "Experian",
-      "group": "mnc",
-      "title": "Senior Software Engineer",
-      "location": "Hyderabad, , India",
-      "level": "Other",
-      "levelEvidence": "Posting mentions 6+ years experience; check requirements",
-      "employment": "Full-time",
-      "url": "https://jobs.smartrecruiters.com/Experian/744000168216559-senior-software-engineer",
-      "publishedAt": "2026-12-21T11:58:01.833Z",
-      "firstSeen": "2026-12-29T14:13:52.836Z",
-      "lastSeen": "2026-12-31T11:28:33.440Z"
+      "lastSeen": "2027-01-01T11:43:46.080Z"
     }
   ]
 }
