@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T04:51:14.399Z",
+  "generatedAt": "2027-01-01T04:44:13.138Z",
   "jobs": [
     {
       "id": "discovery:jio:88062420",
@@ -16,7 +16,7 @@
       "publishedAt": "2026-12-28T00:00:00.000Z",
       "datePrecision": "date",
       "firstSeen": "2026-12-29T14:25:03.186Z",
-      "lastSeen": "2026-12-31T04:51:14.399Z"
+      "lastSeen": "2027-01-01T04:44:13.138Z"
     },
     {
       "id": "discovery:jll:REQ557251",
@@ -33,7 +33,7 @@
       "publishedAt": "2026-12-25T00:00:00.000Z",
       "datePrecision": "relative",
       "firstSeen": "2026-12-29T14:25:03.186Z",
-      "lastSeen": "2026-12-31T04:51:14.399Z"
+      "lastSeen": "2027-01-01T04:44:13.138Z"
     },
     {
       "id": "discovery:amazon:10637187",
@@ -50,7 +50,7 @@
       "publishedAt": "2026-12-24T00:00:00.000Z",
       "datePrecision": "date",
       "firstSeen": "2026-12-30T05:00:45.022Z",
-      "lastSeen": "2026-12-31T04:51:14.399Z"
+      "lastSeen": "2027-01-01T04:44:13.138Z"
     },
     {
       "id": "discovery:apple:200702178-0321",
@@ -67,42 +67,7 @@
       "publishedAt": "2026-12-24T00:00:00.000Z",
       "datePrecision": "date",
       "firstSeen": "2026-12-29T14:25:03.186Z",
-      "lastSeen": "2026-12-31T04:51:14.399Z"
-    },
-    {
-      "id": "discovery:genpact:JR10042312",
-      "requisitionId": "JR10042312",
-      "sourceId": "discovery",
-      "company": "Genpact",
-      "group": "mnc",
-      "title": "Tech Associate, Application Development 5A",
-      "location": "Noida, Uttar Pradesh, India",
-      "level": "Internship",
-      "levelEvidence": "Fixed-term trainee; IT/CS bachelor’s degree listed",
-      "employment": "Full-time fixed-term trainee; compensation not disclosed",
-      "url": "https://genpact.wd108.myworkdayjobs.com/en-US/External_Careers/job/Tech-Associate--Application-Development-5A_JR10042312-1",
-      "publishedAt": "2026-12-23T00:00:00.000Z",
-      "datePrecision": "relative",
-      "firstSeen": "2026-12-29T14:25:03.186Z",
-      "lastSeen": "2026-12-31T04:51:14.399Z",
-      "expiresAt": "2027-02-01T00:00:00.000Z"
-    },
-    {
-      "id": "discovery:paypal:R0139940",
-      "requisitionId": "R0139940",
-      "sourceId": "discovery",
-      "company": "PayPal",
-      "group": "mnc",
-      "title": "Machine Learning, AI Intern",
-      "location": "Bengaluru or Chennai, India",
-      "level": "Internship",
-      "levelEvidence": "3-month AI/ML internship; no prior professional experience required; Python and LLM projects",
-      "employment": "Full-time internship; compensation not disclosed",
-      "url": "https://paypal.wd1.myworkdayjobs.com/jobs/job/Bangalore-Karnataka-India/Machine-Learning--AI-Intern_R0139940",
-      "publishedAt": "2026-12-23T00:00:00.000Z",
-      "datePrecision": "relative",
-      "firstSeen": "2026-12-30T05:00:45.022Z",
-      "lastSeen": "2026-12-31T04:51:14.399Z"
+      "lastSeen": "2027-01-01T04:44:13.138Z"
     },
     {
       "id": "discovery:jio:88062455",
@@ -119,7 +84,7 @@
       "publishedAt": "2026-12-28T00:00:00.000Z",
       "datePrecision": "date",
       "firstSeen": "2026-12-30T05:00:45.022Z",
-      "lastSeen": "2026-12-31T04:51:14.399Z"
+      "lastSeen": "2027-01-01T04:44:13.138Z"
     },
     {
       "id": "discovery:jio:88062550",
@@ -136,7 +101,7 @@
       "publishedAt": "2026-12-28T00:00:00.000Z",
       "datePrecision": "date",
       "firstSeen": "2026-12-30T05:00:45.022Z",
-      "lastSeen": "2026-12-31T04:51:14.399Z"
+      "lastSeen": "2027-01-01T04:44:13.138Z"
     },
     {
       "id": "discovery:apple:200701540-0321",
@@ -153,7 +118,7 @@
       "publishedAt": "2026-12-24T00:00:00.000Z",
       "datePrecision": "date",
       "firstSeen": "2026-12-30T05:00:45.022Z",
-      "lastSeen": "2026-12-31T04:51:14.399Z"
+      "lastSeen": "2027-01-01T04:44:13.138Z"
     },
     {
       "id": "discovery:american-express:26018044",
@@ -170,7 +135,7 @@
       "publishedAt": "2026-12-29T00:00:00.000Z",
       "datePrecision": "date",
       "firstSeen": "2026-12-31T04:51:14.399Z",
-      "lastSeen": "2026-12-31T04:51:14.399Z",
+      "lastSeen": "2027-01-01T04:44:13.138Z",
       "expiresAt": "2027-01-05T00:00:00.000Z"
     },
     {
@@ -188,7 +153,7 @@
       "publishedAt": "2026-12-23T00:00:00.000Z",
       "datePrecision": "date",
       "firstSeen": "2026-12-31T04:51:14.399Z",
-      "lastSeen": "2026-12-31T04:51:14.399Z"
+      "lastSeen": "2027-01-01T04:44:13.138Z"
     },
     {
       "id": "discovery:deloitte:111207",
@@ -205,7 +170,7 @@
       "publishedAt": "2026-12-23T00:00:00.000Z",
       "datePrecision": "date",
       "firstSeen": "2026-12-31T04:51:14.399Z",
-      "lastSeen": "2026-12-31T04:51:14.399Z"
+      "lastSeen": "2027-01-01T04:44:13.138Z"
     },
     {
       "id": "discovery:amazon:10639027",
@@ -222,7 +187,58 @@
       "publishedAt": "2026-12-30T00:00:00.000Z",
       "datePrecision": "date",
       "firstSeen": "2026-12-31T04:51:14.399Z",
-      "lastSeen": "2026-12-31T04:51:14.399Z"
+      "lastSeen": "2027-01-01T04:44:13.138Z"
+    },
+    {
+      "id": "discovery:hitachi-digital:R0154825",
+      "requisitionId": "R0154825",
+      "sourceId": "discovery",
+      "company": "Hitachi Digital Services",
+      "group": "mnc",
+      "title": "Intern B&A-70564",
+      "location": "Pune, Maharashtra, India",
+      "level": "Internship",
+      "levelEvidence": "Employer labels entry level; SAP and Databricks data integration and data product work; degree/batch criteria not disclosed",
+      "employment": "Full-time internship, hybrid; stipend not disclosed",
+      "url": "https://careers.hitachi.com/intern-b-a-70564/job/R0154825",
+      "publishedAt": "2026-12-30T00:00:00.000Z",
+      "datePrecision": "date",
+      "firstSeen": "2027-01-01T04:44:13.138Z",
+      "lastSeen": "2027-01-01T04:44:13.138Z"
+    },
+    {
+      "id": "discovery:yash-technologies:67279",
+      "requisitionId": "67279",
+      "sourceId": "discovery",
+      "company": "YASH Technologies",
+      "group": "mnc",
+      "title": "Associate Trainee - SAP (SuccessFactors) - PM GM",
+      "location": "Hyderabad, Telangana, India",
+      "level": "Graduate / Entry-level",
+      "levelEvidence": "Trainee role; HR-domain exposure and SAP performance/goal management knowledge; certification preferred",
+      "employment": "Employment type not specified; rotational shifts",
+      "url": "https://careers.yash.com/job/Hyderabad-Associate-Trainee-SAP-%28SuccessFactors%29-PM-GM-Job-TG/1372127366/",
+      "publishedAt": "2026-12-28T00:00:00.000Z",
+      "datePrecision": "date",
+      "firstSeen": "2027-01-01T04:44:13.138Z",
+      "lastSeen": "2027-01-01T04:44:13.138Z"
+    },
+    {
+      "id": "discovery:capgemini:602785",
+      "requisitionId": "602785",
+      "sourceId": "discovery",
+      "company": "Capgemini",
+      "group": "mnc",
+      "title": "Azure SRE with Grafana",
+      "location": "Bengaluru, Karnataka, India",
+      "level": "Other",
+      "levelEvidence": "6+ years; cloud observability, Azure, Kubernetes, infrastructure automation",
+      "employment": "Permanent",
+      "url": "https://careers.capgemini.com/job/Bangalore-Azure-SRE-with-Grafana/1462399633/",
+      "publishedAt": "2026-12-31T00:00:00.000Z",
+      "datePrecision": "date",
+      "firstSeen": "2027-01-01T04:44:13.138Z",
+      "lastSeen": "2027-01-01T04:44:13.138Z"
     }
   ]
 }
