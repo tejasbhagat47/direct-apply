@@ -1,134 +1,150 @@
 {
-  "generatedAt": "2027-01-01T11:43:46.080Z",
+  "generatedAt": "2027-01-02T10:44:49.454Z",
   "sources": [
     {
       "id": "cloudflare",
       "name": "Cloudflare",
       "status": "ok",
-      "lastChecked": "2027-01-01T11:43:46.080Z",
+      "lastChecked": "2027-01-02T10:44:49.454Z",
       "count": 0
     },
     {
       "id": "stripe",
       "name": "Stripe",
       "status": "ok",
-      "lastChecked": "2027-01-01T11:43:46.080Z",
+      "lastChecked": "2027-01-02T10:44:49.454Z",
       "count": 0
     },
     {
       "id": "datadog",
       "name": "Datadog",
       "status": "ok",
-      "lastChecked": "2027-01-01T11:43:46.080Z",
+      "lastChecked": "2027-01-02T10:44:49.454Z",
       "count": 0
     },
     {
       "id": "databricks",
       "name": "Databricks",
       "status": "ok",
-      "lastChecked": "2027-01-01T11:43:46.080Z",
+      "lastChecked": "2027-01-02T10:44:49.454Z",
       "count": 2
     },
     {
       "id": "celonis",
       "name": "Celonis",
       "status": "ok",
-      "lastChecked": "2027-01-01T11:43:46.080Z",
+      "lastChecked": "2027-01-02T10:44:49.454Z",
       "count": 0
     },
     {
       "id": "rubrik",
       "name": "Rubrik",
       "status": "ok",
-      "lastChecked": "2027-01-01T11:43:46.080Z",
-      "count": 2
+      "lastChecked": "2027-01-02T10:44:49.454Z",
+      "count": 1
     },
     {
       "id": "canonical",
       "name": "Canonical",
       "status": "ok",
-      "lastChecked": "2027-01-01T11:43:46.080Z",
+      "lastChecked": "2027-01-02T10:44:49.454Z",
       "count": 0
     },
     {
       "id": "razorpay",
       "name": "Razorpay",
       "status": "ok",
-      "lastChecked": "2027-01-01T11:43:46.080Z",
+      "lastChecked": "2027-01-02T10:44:49.454Z",
       "count": 1
     },
     {
       "id": "bosch",
       "name": "Bosch",
       "status": "ok",
-      "lastChecked": "2027-01-01T11:43:46.080Z",
-      "count": 2
+      "lastChecked": "2027-01-02T10:44:49.454Z",
+      "count": 1
     },
     {
       "id": "freshworks",
       "name": "Freshworks",
       "status": "ok",
-      "lastChecked": "2027-01-01T11:43:46.080Z",
+      "lastChecked": "2027-01-02T10:44:49.454Z",
       "count": 0
     },
     {
       "id": "qad",
       "name": "QAD",
       "status": "ok",
-      "lastChecked": "2027-01-01T11:43:46.080Z",
+      "lastChecked": "2027-01-02T10:44:49.454Z",
       "count": 1
     },
     {
       "id": "mongodb",
       "name": "MongoDB",
       "status": "ok",
-      "lastChecked": "2027-01-01T11:43:46.080Z",
+      "lastChecked": "2027-01-02T10:44:49.454Z",
       "count": 3
     },
     {
       "id": "arista",
       "name": "Arista Networks",
       "status": "ok",
-      "lastChecked": "2027-01-01T11:43:46.080Z",
-      "count": 2
+      "lastChecked": "2027-01-02T10:44:49.454Z",
+      "count": 1
     },
     {
       "id": "nielseniq",
       "name": "NielsenIQ",
       "status": "ok",
-      "lastChecked": "2027-01-01T11:43:46.080Z",
+      "lastChecked": "2027-01-02T10:44:49.454Z",
       "count": 10
     },
     {
       "id": "experian",
       "name": "Experian",
       "status": "ok",
-      "lastChecked": "2027-01-01T11:43:46.080Z",
+      "lastChecked": "2027-01-02T10:44:49.454Z",
       "count": 1
     },
     {
       "id": "sutherland",
       "name": "Sutherland",
       "status": "ok",
-      "lastChecked": "2027-01-01T11:43:46.080Z",
+      "lastChecked": "2027-01-02T10:44:49.454Z",
       "count": 2
     },
     {
       "id": "western-digital",
       "name": "Western Digital",
       "status": "ok",
-      "lastChecked": "2027-01-01T11:43:46.080Z",
+      "lastChecked": "2027-01-02T10:44:49.454Z",
       "count": 1
     },
     {
       "id": "eurofins",
       "name": "Eurofins",
       "status": "ok",
-      "lastChecked": "2027-01-01T11:43:46.080Z",
+      "lastChecked": "2027-01-02T10:44:49.454Z",
       "count": 16
     }
   ],
   "jobs": [
+    {
+      "id": "western-digital:744000169665969",
+      "requisitionId": "23d30993-60e1-43a6-b0f2-2b02433123ab",
+      "sourceId": "western-digital",
+      "company": "Western Digital",
+      "group": "mnc",
+      "title": "Senior Engineer, Data Analytics Engineering  (Master's degree in Engineering with Python programming ,SQL/MySQL  and CI/CD)",
+      "location": "Bengaluru, KA, India",
+      "level": "Other",
+      "levelEvidence": "Experienced or other career level",
+      "employment": "Full-time",
+      "url": "https://jobs.smartrecruiters.com/WesternDigital/744000169665969-senior-engineer-data-analytics-engineering-master-s-degree-in-engineering-with-python-programming-sql-mysql-and-ci-cd-",
+      "publishedAt": "2027-01-02T10:34:27.232Z",
+      "firstSeen": "2027-01-02T10:44:49.454Z",
+      "lastSeen": "2027-01-02T10:44:49.454Z"
+    },
     {
       "id": "nielseniq:744000169542074",
       "requisitionId": "74be4465-727a-4181-a784-cc010d90c740",
@@ -143,7 +159,7 @@
       "url": "https://jobs.smartrecruiters.com/NielsenIQ/744000169542074-associate-data-scientist",
       "publishedAt": "2026-12-31T19:19:58.223Z",
       "firstSeen": "2027-01-01T11:43:46.080Z",
-      "lastSeen": "2027-01-01T11:43:46.080Z"
+      "lastSeen": "2027-01-02T10:44:49.454Z"
     },
     {
       "id": "nielseniq:744000169518139",
@@ -159,7 +175,7 @@
       "url": "https://jobs.smartrecruiters.com/NielsenIQ/744000169518139-senior-product-manager-data-science-measurement",
       "publishedAt": "2026-12-31T12:37:42.931Z",
       "firstSeen": "2027-01-01T11:43:46.080Z",
-      "lastSeen": "2027-01-01T11:43:46.080Z"
+      "lastSeen": "2027-01-02T10:44:49.454Z"
     },
     {
       "id": "nielseniq:744000169518008",
@@ -175,7 +191,7 @@
       "url": "https://jobs.smartrecruiters.com/NielsenIQ/744000169518008-data-scientist",
       "publishedAt": "2026-12-31T12:35:40.885Z",
       "firstSeen": "2027-01-01T11:43:46.080Z",
-      "lastSeen": "2027-01-01T11:43:46.080Z"
+      "lastSeen": "2027-01-02T10:44:49.454Z"
     },
     {
       "id": "nielseniq:744000169517948",
@@ -191,7 +207,7 @@
       "url": "https://jobs.smartrecruiters.com/NielsenIQ/744000169517948-senior-data-scientist",
       "publishedAt": "2026-12-31T12:35:22.038Z",
       "firstSeen": "2027-01-01T11:43:46.080Z",
-      "lastSeen": "2027-01-01T11:43:46.080Z"
+      "lastSeen": "2027-01-02T10:44:49.454Z"
     },
     {
       "id": "nielseniq:744000169517888",
@@ -207,7 +223,7 @@
       "url": "https://jobs.smartrecruiters.com/NielsenIQ/744000169517888-principal-data-scientist",
       "publishedAt": "2026-12-31T12:35:03.839Z",
       "firstSeen": "2027-01-01T11:43:46.080Z",
-      "lastSeen": "2027-01-01T11:43:46.080Z"
+      "lastSeen": "2027-01-02T10:44:49.454Z"
     },
     {
       "id": "nielseniq:744000169517628",
@@ -223,7 +239,7 @@
       "url": "https://jobs.smartrecruiters.com/NielsenIQ/744000169517628-sr-data-scientist",
       "publishedAt": "2026-12-31T12:29:18.810Z",
       "firstSeen": "2027-01-01T11:43:46.080Z",
-      "lastSeen": "2027-01-01T11:43:46.080Z"
+      "lastSeen": "2027-01-02T10:44:49.454Z"
     },
     {
       "id": "nielseniq:744000169517479",
@@ -239,7 +255,7 @@
       "url": "https://jobs.smartrecruiters.com/NielsenIQ/744000169517479-junior-technology-support-engineer",
       "publishedAt": "2026-12-31T12:18:48.893Z",
       "firstSeen": "2027-01-01T11:43:46.080Z",
-      "lastSeen": "2027-01-01T11:43:46.080Z"
+      "lastSeen": "2027-01-02T10:44:49.454Z"
     },
     {
       "id": "nielseniq:744000169514569",
@@ -255,7 +271,7 @@
       "url": "https://jobs.smartrecruiters.com/NielsenIQ/744000169514569-senior-learning-technology-innovation-consultant",
       "publishedAt": "2026-12-31T11:21:05.513Z",
       "firstSeen": "2026-12-31T11:28:33.440Z",
-      "lastSeen": "2027-01-01T11:43:46.080Z"
+      "lastSeen": "2027-01-02T10:44:49.454Z"
     },
     {
       "id": "bosch:744000169502229",
@@ -271,7 +287,7 @@
       "url": "https://jobs.smartrecruiters.com/BoschGroup/744000169502229-group-leader-of-technical-support-and-services",
       "publishedAt": "2026-12-31T09:14:40.935Z",
       "firstSeen": "2026-12-31T11:28:33.440Z",
-      "lastSeen": "2027-01-01T11:43:46.080Z"
+      "lastSeen": "2027-01-02T10:44:49.454Z"
     },
     {
       "id": "nielseniq:744000169500299",
@@ -287,7 +303,7 @@
       "url": "https://jobs.smartrecruiters.com/NielsenIQ/744000169500299-ai-analyst-bi",
       "publishedAt": "2026-12-31T08:52:11.162Z",
       "firstSeen": "2026-12-31T11:28:33.440Z",
-      "lastSeen": "2027-01-01T11:43:46.080Z"
+      "lastSeen": "2027-01-02T10:44:49.454Z"
     },
     {
       "id": "nielseniq:744000169495019",
@@ -303,7 +319,7 @@
       "url": "https://jobs.smartrecruiters.com/NielsenIQ/744000169495019-principal-software-engineer",
       "publishedAt": "2026-12-31T06:58:33.088Z",
       "firstSeen": "2026-12-31T11:28:33.440Z",
-      "lastSeen": "2027-01-01T11:43:46.080Z"
+      "lastSeen": "2027-01-02T10:44:49.454Z"
     },
     {
       "id": "databricks:9004186002",
@@ -319,7 +335,7 @@
       "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=9004186002",
       "publishedAt": "2026-12-31T02:54:37.000Z",
       "firstSeen": "2026-12-31T11:28:33.440Z",
-      "lastSeen": "2027-01-01T11:43:46.080Z"
+      "lastSeen": "2027-01-02T10:44:49.454Z"
     },
     {
       "id": "eurofins:744000169270939",
@@ -335,7 +351,7 @@
       "url": "https://jobs.smartrecruiters.com/Eurofins/744000169270939-dot-net-fullstack-developer-angular-",
       "publishedAt": "2026-12-29T18:29:16.773Z",
       "firstSeen": "2026-12-30T11:10:54.132Z",
-      "lastSeen": "2027-01-01T11:43:46.080Z"
+      "lastSeen": "2027-01-02T10:44:49.454Z"
     },
     {
       "id": "eurofins:744000169227491",
@@ -351,7 +367,7 @@
       "url": "https://jobs.smartrecruiters.com/Eurofins/744000169227491-sr-qa-test-engineer",
       "publishedAt": "2026-12-29T12:58:44.510Z",
       "firstSeen": "2026-12-29T14:13:52.836Z",
-      "lastSeen": "2027-01-01T11:43:46.080Z"
+      "lastSeen": "2027-01-02T10:44:49.454Z"
     },
     {
       "id": "qad:744000169188319",
@@ -367,7 +383,7 @@
       "url": "https://jobs.smartrecruiters.com/QADInc/744000169188319-director-security-program-management",
       "publishedAt": "2026-12-29T04:52:33.895Z",
       "firstSeen": "2026-12-29T13:59:06.529Z",
-      "lastSeen": "2027-01-01T11:43:46.080Z"
+      "lastSeen": "2027-01-02T10:44:49.454Z"
     },
     {
       "id": "mongodb:8358109",
@@ -383,7 +399,7 @@
       "url": "https://www.mongodb.com/careers/job/?gh_jid=8358109",
       "publishedAt": "2026-12-28T15:53:50.000Z",
       "firstSeen": "2026-12-29T14:13:52.836Z",
-      "lastSeen": "2027-01-01T11:43:46.080Z"
+      "lastSeen": "2027-01-02T10:44:49.454Z"
     },
     {
       "id": "eurofins:744000169131709",
@@ -399,7 +415,7 @@
       "url": "https://jobs.smartrecruiters.com/Eurofins/744000169131709-lead-engineer-net-angular-",
       "publishedAt": "2026-12-28T15:19:43.629Z",
       "firstSeen": "2026-12-29T14:13:52.836Z",
-      "lastSeen": "2027-01-01T11:43:46.080Z"
+      "lastSeen": "2027-01-02T10:44:49.454Z"
     },
     {
       "id": "eurofins:744000169104399",
@@ -415,7 +431,7 @@
       "url": "https://jobs.smartrecruiters.com/Eurofins/744000169104399-senior-product-sustenance-engineer-net-support-azure-sql-",
       "publishedAt": "2026-12-28T11:27:15.081Z",
       "firstSeen": "2026-12-29T14:13:52.836Z",
-      "lastSeen": "2027-01-01T11:43:46.080Z"
+      "lastSeen": "2027-01-02T10:44:49.454Z"
     },
     {
       "id": "razorpay:4767143005",
@@ -431,7 +447,7 @@
       "url": "https://job-boards.greenhouse.io/razorpaysoftwareprivatelimited/jobs/4767143005",
       "publishedAt": "2026-12-28T10:17:23.000Z",
       "firstSeen": "2026-12-29T13:54:04.408Z",
-      "lastSeen": "2027-01-01T11:43:46.080Z"
+      "lastSeen": "2027-01-02T10:44:49.454Z"
     },
     {
       "id": "experian:744000169078819",
@@ -447,7 +463,7 @@
       "url": "https://jobs.smartrecruiters.com/Experian/744000169078819-senior-analyst-data-operations",
       "publishedAt": "2026-12-28T06:57:57.009Z",
       "firstSeen": "2026-12-29T14:13:52.836Z",
-      "lastSeen": "2027-01-01T11:43:46.080Z"
+      "lastSeen": "2027-01-02T10:44:49.454Z"
     },
     {
       "id": "sutherland:744000168917450",
@@ -463,7 +479,7 @@
       "url": "https://jobs.smartrecruiters.com/Sutherland/744000168917450-technical-support-specialist-tss-",
       "publishedAt": "2026-12-24T18:40:15.802Z",
       "firstSeen": "2026-12-29T14:13:52.836Z",
-      "lastSeen": "2027-01-01T11:43:46.080Z"
+      "lastSeen": "2027-01-02T10:44:49.454Z"
     },
     {
       "id": "sutherland:744000168890109",
@@ -479,7 +495,7 @@
       "url": "https://jobs.smartrecruiters.com/Sutherland/744000168890109-forward-deployed-engineer-fde-l3",
       "publishedAt": "2026-12-24T12:07:21.192Z",
       "firstSeen": "2026-12-29T14:13:52.836Z",
-      "lastSeen": "2027-01-01T11:43:46.080Z"
+      "lastSeen": "2027-01-02T10:44:49.454Z"
     },
     {
       "id": "databricks:8998855002",
@@ -495,7 +511,7 @@
       "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8998855002",
       "publishedAt": "2026-12-24T10:39:35.000Z",
       "firstSeen": "2026-12-29T13:54:04.408Z",
-      "lastSeen": "2027-01-01T11:43:46.080Z"
+      "lastSeen": "2027-01-02T10:44:49.454Z"
     },
     {
       "id": "eurofins:744000168864130",
@@ -511,7 +527,7 @@
       "url": "https://jobs.smartrecruiters.com/Eurofins/744000168864130-infrastructure-windows-it-system-engineer",
       "publishedAt": "2026-12-24T08:42:36.015Z",
       "firstSeen": "2026-12-29T14:13:52.836Z",
-      "lastSeen": "2027-01-01T11:43:46.080Z"
+      "lastSeen": "2027-01-02T10:44:49.454Z"
     },
     {
       "id": "eurofins:744000168864230",
@@ -527,7 +543,7 @@
       "url": "https://jobs.smartrecruiters.com/Eurofins/744000168864230-infrastructure-it-database-engineer",
       "publishedAt": "2026-12-24T08:39:30.780Z",
       "firstSeen": "2026-12-29T14:13:52.836Z",
-      "lastSeen": "2027-01-01T11:43:46.080Z"
+      "lastSeen": "2027-01-02T10:44:49.454Z"
     },
     {
       "id": "eurofins:744000168863769",
@@ -543,7 +559,7 @@
       "url": "https://jobs.smartrecruiters.com/Eurofins/744000168863769-infrastructure-it-network-engineer",
       "publishedAt": "2026-12-24T08:37:03.291Z",
       "firstSeen": "2026-12-29T14:13:52.836Z",
-      "lastSeen": "2027-01-01T11:43:46.080Z"
+      "lastSeen": "2027-01-02T10:44:49.454Z"
     },
     {
       "id": "arista:744000168790995",
@@ -559,7 +575,7 @@
       "url": "https://jobs.smartrecruiters.com/AristaNetworks/744000168790995-it-business-analyst-ii",
       "publishedAt": "2026-12-23T17:29:50.615Z",
       "firstSeen": "2026-12-29T14:13:52.836Z",
-      "lastSeen": "2027-01-01T11:43:46.080Z"
+      "lastSeen": "2027-01-02T10:44:49.454Z"
     },
     {
       "id": "rubrik:8486849",
@@ -575,7 +591,7 @@
       "url": "https://www.rubrik.com/company/careers/departments/job.8486849?gh_jid=8486849",
       "publishedAt": "2026-12-23T12:59:03.000Z",
       "firstSeen": "2026-12-29T13:56:07.498Z",
-      "lastSeen": "2027-01-01T11:43:46.080Z"
+      "lastSeen": "2027-01-02T10:44:49.454Z"
     },
     {
       "id": "mongodb:8511249",
@@ -591,7 +607,7 @@
       "url": "https://www.mongodb.com/careers/job/?gh_jid=8511249",
       "publishedAt": "2026-12-23T12:54:36.000Z",
       "firstSeen": "2026-12-29T14:13:52.836Z",
-      "lastSeen": "2027-01-01T11:43:46.080Z"
+      "lastSeen": "2027-01-02T10:44:49.454Z"
     },
     {
       "id": "mongodb:8511228",
@@ -607,71 +623,7 @@
       "url": "https://www.mongodb.com/careers/job/?gh_jid=8511228",
       "publishedAt": "2026-12-23T12:39:22.000Z",
       "firstSeen": "2026-12-29T14:13:52.836Z",
-      "lastSeen": "2027-01-01T11:43:46.080Z"
-    },
-    {
-      "id": "rubrik:8486852",
-      "requisitionId": "3678885",
-      "sourceId": "rubrik",
-      "company": "Rubrik",
-      "group": "mnc",
-      "title": "Specialist Sales Engineer, Cloud (India)",
-      "location": "Bengaluru, India",
-      "level": "Other",
-      "levelEvidence": "Experience not established",
-      "employment": "",
-      "url": "https://www.rubrik.com/company/careers/departments/job.8486852?gh_jid=8486852",
-      "publishedAt": "2026-12-23T10:20:08.000Z",
-      "firstSeen": "2026-12-29T13:56:07.498Z",
-      "lastSeen": "2027-01-01T11:43:46.080Z"
-    },
-    {
-      "id": "bosch:744000168678530",
-      "requisitionId": "a55c1863-d66a-4822-a2b7-45e692119e00",
-      "sourceId": "bosch",
-      "company": "Bosch",
-      "group": "mnc",
-      "title": "Software Engineer_Full_Stack",
-      "location": "coimbatore, , India",
-      "level": "Other",
-      "levelEvidence": "Posting mentions 3+ years experience; check requirements",
-      "employment": "Full-time",
-      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000168678530-software-engineer-full-stack",
-      "publishedAt": "2026-12-23T05:01:59.148Z",
-      "firstSeen": "2026-12-29T13:59:06.529Z",
-      "lastSeen": "2027-01-01T11:43:46.080Z"
-    },
-    {
-      "id": "western-digital:744000168678599",
-      "requisitionId": "4718392e-0176-4108-b343-2c50784b7c22",
-      "sourceId": "western-digital",
-      "company": "Western Digital",
-      "group": "mnc",
-      "title": "Principal Engineer, Data Analytics Engineering",
-      "location": "Bengaluru, KA, India",
-      "level": "Other",
-      "levelEvidence": "Experienced or other career level",
-      "employment": "Full-time",
-      "url": "https://jobs.smartrecruiters.com/WesternDigital/744000168678599-principal-engineer-data-analytics-engineering",
-      "publishedAt": "2026-12-23T05:00:43.214Z",
-      "firstSeen": "2026-12-29T14:13:52.836Z",
-      "lastSeen": "2027-01-01T11:43:46.080Z"
-    },
-    {
-      "id": "arista:744000168568008",
-      "requisitionId": "eb8c70e8-a2af-48b5-b820-c66d127a83a6",
-      "sourceId": "arista",
-      "company": "Arista Networks",
-      "group": "mnc",
-      "title": "Salesforce Support Engineer (Techno Functional)",
-      "location": "Pune, MH, India",
-      "level": "Other",
-      "levelEvidence": "Experienced or other career level",
-      "employment": "Full-time",
-      "url": "https://jobs.smartrecruiters.com/AristaNetworks/744000168568008-salesforce-support-engineer-techno-functional-",
-      "publishedAt": "2026-12-22T15:58:56.274Z",
-      "firstSeen": "2026-12-29T14:13:52.836Z",
-      "lastSeen": "2027-01-01T11:43:46.080Z"
+      "lastSeen": "2027-01-02T10:44:49.454Z"
     }
   ]
 }
